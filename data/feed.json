@@ -1,7 +1,501 @@
 {
-  "version": "1796475015322",
-  "generatedAt": "2026-12-05T12:50:15.322Z",
+  "version": "1796504666696",
+  "generatedAt": "2026-12-05T21:04:26.696Z",
   "items": [
+    {
+      "id": "047acc1d506aa0af68f530351eb000a71bdc08bd",
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "url": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-tech",
+      "source_name": "BBC News",
+      "published": "2026-12-05T20:56:26.000Z",
+      "summary_90w": "",
+      "raw": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "6b1a785933cd160bd3184bae1f2bd58adb8bbc5c",
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T20:56:05.000Z",
+      "summary_90w": "",
+      "raw": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "69cd96645768bfdf6e53fb7f87d943c1652d6f20",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-05T20:55:57.000Z",
+      "summary_90w": "",
+      "raw": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but that wasn't enough to save it, and after two years it was forced to shut down. \nAt the time, Yo was often derided as dumb and annoying, but in 2026, its minimal to the point of absurdity feature set feels appealingly quaint. Yo was a product of a more innocent time, when the internet in general seemed less like a mistake and could, at times, actually be fun. \nThe …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "5a3726782f9e4d5929b44ddf8a7fa3efea8a65a2",
+      "title": "Luigi Mangione's lawyers ask for 25-year maximum sentence as family attest to his character",
+      "url": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-05T20:46:13.000Z",
+      "summary_90w": "",
+      "raw": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "522bd8ee1c33eef6f18c448aabf30dbc0abc47f2",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-05T20:33:04.000Z",
+      "summary_90w": "",
+      "raw": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a shockwave announcing your presence, and powerful new weapons will become available.\nIt's a significant shakeup to Epic's battle royale hit, which Epic is trying to keep fresh as the game approaches its 10-year anniversary in 2027. Epic isn't afraid to drastically change Fortnite, which is part of why it has remained popular after nearly a decade. But …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "2e85b3299bc6649facced313f33b78d39bff1181",
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T20:30:55.000Z",
+      "summary_90w": "",
+      "raw": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "03ab832ce1952ba76baf78027b9e78a6ede9f9ac",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-05T20:22:40.000Z",
+      "summary_90w": "",
+      "raw": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "4586a994d7084de594a3819a9f461b7a93284771",
+      "title": "Greece tax site temporarily taken offline over cyber-attack",
+      "url": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T20:16:36.000Z",
+      "summary_90w": "",
+      "raw": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "aa094c6772274c7757c8d7f224e0665eb1a17dd1",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-05T19:49:32.000Z",
+      "summary_90w": "",
+      "raw": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the US government and acknowledged that they were the \"frontier SI companies\" referred to in the December 2nd NSA announcement recommending accelerating the transition to post-quantum cryptography standards.\nTheir joint statement begins:\nIn recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknes …\n\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "c84b0c1a6953208657c21684ab5d0a5390c40d61",
+      "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-05T19:27:13.000Z",
+      "summary_90w": "",
+      "raw": "In a court filing Saturday, Mangione said any admiration toward him is \"unwarranted and misplaced.\" His lawyers are requesting a sentence of less than 25 years.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "00d160a730dcb0e4c807ae4a8008b1ae7e365200",
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T19:04:15.000Z",
+      "summary_90w": "",
+      "raw": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "1b1e18feae50c4f37b399a7a5e2d97edc6bac41e",
+      "title": "Indigenous treaty could add $2.3bn to the Victorian economy if it’s not scrapped, report says",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/victorias-first-nations-treaty-would-add-more-than-2bn-to-economy-over-10-years-report-says-ntwnfb",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-05T19:00:35.000Z",
+      "summary_90w": "",
+      "raw": "Analysis finds agreement would benefit state by reducing incarceration rates, improving health and growing jobs for Aboriginal people\n\nGet our breaking news email, free app or daily news podcast\n\nVictoria’s treaty with its First Nations people would deliver more than double its operating costs in economic returns over the next decade, an analysis has shown, challenging the new Coalition government’s push to scrap the landmark agreement.\nThe report, conducted by economics and policy advisory firm Mandala on behalf of the Victorian Treaty Authority, found the treaty would contribute at least $2.3bn in economic value to the state over the next 10 years – 2.5 times its cost.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "ec9956f538dbadd2300a9b7145f9eb99fe7468b4",
+      "title": "Bob’s insurance costs have risen by 533% since 2010. He’s not the only Australian worried about their premiums",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/06/australia-home-insurance-premiums-rising-extreme-weather-climate-inflation",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-05T19:00:33.000Z",
+      "summary_90w": "",
+      "raw": "Guardian readers say basic insurance is becoming completely unaffordable as the industry points to major payouts made in the face of extreme weather and the climate crisis\n\nGet our breaking news email, free app or daily news podcast\n\nWhen Bob Russell did the maths earlier this month, he found the figure in front of him hard to believe. The cost of insuring his Brisbane home and contents had increased by 533% since 2010.\nDespite switching insurers four times in search of a better deal, the 76-year-old says his premium kept climbing. It almost doubled between 2020 and 2024, before rising by nearly a quarter again over the past two years.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "1d8d55c3b5b295f5bd24e075a57088c67f1a40a5",
+      "title": "Two men die in Channel crossing after girl's death",
+      "url": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T18:59:11.000Z",
+      "summary_90w": "",
+      "raw": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "5512baa365aec87a9b690685c9e044b16f51df8c",
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "url": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T18:55:01.000Z",
+      "summary_90w": "",
+      "raw": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "ad0bab3d154fde9c8ea5cd87cf41e3bde1217d6d",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-05T18:51:03.000Z",
+      "summary_90w": "",
+      "raw": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "3dde4e600bdc8cf8a8b00416e3cb8051dda8470e",
+      "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-05T18:25:34.000Z",
+      "summary_90w": "",
+      "raw": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "c4e9755b32a483fd2a090231f431f17a88b64949",
+      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T18:09:12.000Z",
+      "summary_90w": "",
+      "raw": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "601ea175c07c5eec69012f717bad5d9f727cb8de",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-05T17:00:00.000Z",
+      "summary_90w": "",
+      "raw": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "087feec2b4ba85aaa4b3cf1e7340c88e2bf84768",
+      "title": "Trump renames California forest after film star John Wayne",
+      "url": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T16:59:38.000Z",
+      "summary_90w": "",
+      "raw": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "bcdca36a33d25ead58e424d7abf4dd1c98e43608",
+      "title": "Girl, 11, dies after incident on small boat trying to cross Channel",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/04/girl-dies-small-boat-channel",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-05T16:49:57.000Z",
+      "summary_90w": "",
+      "raw": "Police investigation has begun, officials say, into death of child who was Turkish national\nA girl has died after an incident on a small boat crossing the Channel.\nKent police confirmed on Saturday the child was 11 years old and a Turkish national.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "8925283b2a21f1ae700f2fc0d0fdf8cbe66f3d34",
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-05T16:45:11.000Z",
+      "summary_90w": "",
+      "raw": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "4d17df94b6fe039617462ca8c9f2c10f9d2c3a62",
+      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-05T16:23:16.000Z",
+      "summary_90w": "",
+      "raw": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter\nThe Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said.\nIt is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "f2f0fc4c341458c7782a13490fa457a9a32bde55",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-05T16:15:00.000Z",
+      "summary_90w": "",
+      "raw": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "4fa12ebb52f0628174eead1f124e042855979467",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-05T16:00:00.000Z",
+      "summary_90w": "",
+      "raw": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instruments, where he acts as CEO. Since launching its hardware synth, the company has also gotten into the world of virtual instruments with Pistil and Orchid V.\nWhile Laubscher has spent most of his career in design and as an entrepreneur (a term he says he hates), Telepathic Instruments is actually an opportunity for him to get back to his roots. Befor …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "169b2362f1e28b291ab92d08c44b4224b9d83470",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-05T15:58:00.000Z",
+      "summary_90w": "",
+      "raw": "Who doesn’t want to put Sony’s infamous boot sound on their Christmas tree? | Image: Cameron Faulkner / The Verge\t\n\nAs a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-ish Keepsake ornament hits me as hard as it does, even if the MSRP of $28.99 has often discouraged me from picking it up. Thankfully, it’s now on sale at Amazon for $19.91 (about $9 off), which is less than $2 shy of its best price to date.\nPlayStation Console Ornament with Light and Sound\n\nWhere to Buy:\n\n $28.99 $19.91 at Amazon\n\nLike Hallmark’s Xbox 360 replica from last year, the company’s PlayStation version is a miniature light-and-sound homage meant to hang from your tree. It’s the pre-DualShock version of the console, complete with a power plug, a faux A/V port, and a controller (model SCPH-1080), the latter of which is glued to the ornament alongside its flexible cable. However, despite all the little details, the best part is undoubtedly the power button, which, when pressed, triggers green LED lights and plays the signature PlayStation boot sound in full. It even comes with the required 1.5-volt coin batteries, saving you an unwanted trek to the store when it’s time to decorate the tree.\nRead our hands-on impressions.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "b94ba66c520030376ac03b3021f19b36f88ca1af",
+      "title": "Russian drones target people gathering round Christmas tree in Zaporizhzhia",
+      "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-05T15:56:01.000Z",
+      "summary_90w": "",
+      "raw": "‘Vile, brutal and completely cynical’ attack injures five, including two children, as they pose for photo\nRussian drones have targeted people taking photographs of the Christmas tree in the Ukrainian city of Zaporizhzhia’s main square, injuring five including two young children.\nVideo footage of the attack showed a group posing for pictures with Ukrainian flags in front of the 20-metre tall tree as the drone struck and then exploded, in the latest Russian strike on a civilian target.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "68b8037d4618ec388f4bb44f83785dabb92f1252",
+      "title": "Cuba condemns plane dropping leaflets over 'violation' of its airspace",
+      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-05T15:55:50.000Z",
+      "summary_90w": "",
+      "raw": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "6837082ad86e0fef6ee1cbac4e6a503a1b058092",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-05T15:18:36.000Z",
+      "summary_90w": "",
+      "raw": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "84099a80f39a3bf65cc72aae318ea15803d311e8",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-05T15:00:00.000Z",
+      "summary_90w": "",
+      "raw": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.\nOliver spent years working on self-driving cars, and you’ll hear him say he thinks the industry went about them all wrong — that the systems used for self-driving are pretty narrow. And world models trained on vast amounts of video would be much more robust, the same way large language models trained on vast amounts of text are much more flexible than traditional software.\nAs Oliver sees it, this could be the secret to unlocking a robotic explosion, and the market for the video data to train these world models is enormous and growing. After our talk, a data vendor literally snuck backstage to pitch Oliver on sourcing whatever video data he wanted at a rate of $100 per hour of video, which apparently is quite high. It was a remarkable scene.\nOf course, I also had a lot of questions about what it might mean to build robots like this. There’s the obvious Terminator scenario, but also more prosaic safety and alignment concerns, especially for robots in the home.\nI also wanted to know where the compute for these robots would live, what other kinds of technologies we’d need to invent to make this work, and whether any of this is possible in our current political climate given that most of the world’s robots are currently made in China.\nOliver was game to go deep on all of it. We ended by talking about what a computer might even look like in five years. It was some real Decoder stuff.\nBefore we get going, do me a favor and subscribe to Decoder on YouTube, where we put out new episodes every Monday and Thursday.\nOkay: Odyssey CEO Oliver Cameron. Here we go.\n\n\nThis interview has been lightly edited by length and clarity.\nHey, everybody. I am very excited to welcome to the stage Oliver Cameron, the CEO of Odyssey.\nIt’s great to see you.\nAll right. I have so many questions for you.\nLet’s begin.\nWhen are the robots going to take all of our jobs, Oliver?\nWhen are the robots going to take all of our jobs? Hard to put a timeline. I come from driverless cars.\nWe got into a lot of trouble putting dates on things. But I guess one way to look at it would be to look at the data sets that these models are training on and say, ‘’If you were to inspect 10,000 feet, all these data sets, what tasks are these models learning?” I guess if you looked enough at all those tasks, you’d probably assume it’s going to happen pretty soon.\nSo you did come from driverless cars. You were at Cruise?\nVP of product at Cruise.\nThis is the comparison that’s in my mind as I sat down to prepare to have a conversation with you. We did go through a pretty rough journey to, I don’t know, Zoox cars driving around Vegas.\nIt’s still jagged. They can’t do everything, but we’ve arrived at a place where you can see there’s an inflection point in driverless cars. World models are in the same kind of pathway, right?\nMm-hmm.\nMake the comparison. How should I evaluate what a world model that can control any arbitrary robot is and how close we are to that to the pathway we took to a different set of technologies that might be able to drive a car?\nWith hindsight, we have been building driverless cars all wrong.\nYeah?\nArguably [we’ve been building] all robots all wrong for a long period of time. I don’t blame people because it was just what was known at the time, but if somehow now we could wipe from our memory self-driving cars and say, “With today’s technology, how would we build a car that can drive by itself?” it would definitely not be how they’re currently architected, albeit they’re still amazing and incredible things.\nI think we’d probably say, “How do we humans drive cars?” We grow up. We go through 17 years of experience. We fall over. We make mistakes. We watch our parents drive. We learn rules. We learn fear. We learn all these concepts, and then we get behind the wheel of a car for 30 hours.\n\n\n\nVerge subscribers, don’t forget you get exclusive access to ad-free Decoder wherever you get your podcasts. Head here. Not a subscriber? You can sign up here. \nSo how could an intelligence replicate that sort of behavior? If you were to look at a self-driving car today, what it really is, is effectively an intelligence that only knows how to drive and needs to be fed hundreds of thousands of hours of driving to drive a car, and it can’t do anything else, and it gets stuck in dumb situations from time to time.\nWhat this really represents is that most of robotics, most physical AI historically has been very narrow. You teach these models very narrow concepts. They learn the narrow concepts, but they miss the broader picture. World models really represent this idea that you can build a general physical intelligence, a very generally capable technology that has this broad understanding of the world. You can then place that into any physical embodiment, whether that’s a car, a robot, a humanoid, a drone, and it knows what to do and knows how to act.\nLet’s talk about Odyssey in that context. This is your company. You started it. Explain what the mission is. You started with building entertainment products and video models. You pivoted to world models. Talk about how you ended up at world models, and then specifically, for this audience, how the world model is different from the standard LLM models that we’re all familiar with at this point.\nOur mission is to learn about the world to better it. There is something about the world that we exist in that’s really fascinating, really beautiful, and amazing. If we just can learn it in a machine, that’s going to produce really interesting breakthroughs, scientific breakthroughs, cultural breakthroughs even, who knows?\nThat’s our mission. That’s why we wake up every day. And our company got started with this idea that in driverless cars, we trained these relatively narrow models that could predict the world, that could predict the actions of humans in the world.\nThat just seemed really cool, and these were what we’d now refer to as early world models, narrow world models. One of the beliefs we had is that that should be a general-purpose technology, that you could expand these narrow models to become more general. And at the time, 2023, it felt like industries like gaming, entertainment and education would be benefited by world models.\nI think as we’ve grown the capabilities of these models, advanced them, we’ve just seen that inside them is all this knowledge and all of these potential new applications beyond just those. Now, we’re very much focused on those, but more increasingly on physical artificial intelligence.\nAt this point we’re in an era of the large language model. We’ve ingested the internet. We’ve taken all the copyrighted work in the world, and we put it in these models, and we can do next-token prediction for words and images to do multimodal reasonably well.\nWe can write a lot of software code. We can solve the Riemann hypothesis. A world model seems notably different to me. You can take any arbitrary mechanical device and control it to some amount of precision in the real world. How is the training of that different, and then how is the architecture of the model itself different?\nA language model, of course, learns from lots of text that exists on the internet and beyond, and a world model learns from lots of video. What a world model is learning during training time is what happens to that video over time, and if this video is of the world, then what it’s learning is how the world itself evolves over time.\nSo take this bottle: I won’t do this, but if I was to push it over and there was a video of that, what is the model learning? It’s learning that I am a human, that I’m strong enough to push this bottle, that if I push it with this much force and it falls this way, gravity’s going to take it from here and it’s going to fall to the ground.\nIs it doing frame by frame analysis?\nYes, correct.\nTo say, “Okay, the bottle has moved this amount of time in this many frames.”\nBetween this frame and this frame, what’s changed?\nYeah.\nIt learns all the patterns that exist in that change, and then what that can be used for after you train that model is to provide the model with what the world currently looks like and say, “Here’s an action I want to take.”\n[For example, say] I’m a robot now. I’m a humanoid. My action is I want to pick up this glass cup here, and what it’s going to predict is that action taking place and the consequences of the action and if the action is successful. And then it’s going to simulate that and roll that out, and what that really means is that you have this physical intelligence in the brain of a robot that can predict the consequences of its actions, and it’s trained directly on what the world is and how it unfolds over time.\nWe believe it is this physical intelligence that understands the world, understands how it changes and has the capability of interacting within it.\nAnd you’ve trained three generations of a world model, right?\nYeah.\nYou’re on Odyssey-3?\nYeah.\nWhat does that training look like? Where are you getting the data sets from? How compute intensive is it?\nInternet skill video, plus there is this marketplace of physical AI data companies that are—\nI’m sorry, what is a physical AI data company?\nThat’s a strange term, I know. But in the last year, this almost new industry has sprouted of all of these companies that, to put it very simply, are putting cameras on people and — dystopian, I know — recording the tasks that they do.\nSo take, I don’t know, a factory worker on a factory line. It’s recording from the perspective of the human, what they’re doing with their hands, the tasks that they’re doing, and that is one piece of training data that makes its way into models like ours. You sum all this up and what you have is this sort of gargantuan data set of the world from every angle you can think of. It’s tasks of humans, environments that humans are in, physics simulations — just everything that you could possibly want to describe.\nTo me, this is an example of the comparison with lived experience. If we were to somehow be able to inspect our lived experience, I think it would look a lot like the data sets that these models are being trained on.\nI’m trying to imagine my lived experience of, like, “I really hate unloading the dishwasher.” This is useful information for a company that wants to be worth many, many millions of dollars. I think all you would get from me is, “I truly hate doing this task.”\nMake the comparison for me to the pathway that LLMs took, and then again to cars. Because I think we can experience the cars, but it feels like the cars are brittle in very specific ways.\nYes.\nAnd you are describing something that might not be so brittle. With LLMs, we did next-token prediction. We got to, I don’t know, GPT-3. Everyone thought the computer was alive for five minutes.\nBing tried to make out with my friend Kevin Roose on the front page of The New York Times — a very important moment for me personally as a consumer of The Times and Kevin’s friend. Then we did reinforcement learning. We built harnesses to get to agents. Are these all the same techniques you will use?\nYeah.\nBecause reinforcement learning for cars was like you had a safety driver.\nRight, right.\nMake the comparison here.\nThey’re two totally different technological paths. In the driverless car example, and it’s a safety-critical system, it somewhat makes sense to say you have your input of your senses, and then you have this array of different models for different tasks. You have your perception model, your planning model, your prediction model, and each step of the way, really those models are implementing a bunch of heuristics of what the world looks like, how to behave and those sorts of things.\nYou get this very… not quite deterministic system, but a more predictable system. And then you have steering commands that come out the other side. It is sort of very robotic, but not very intelligent. That’s driverless cars.\nThen language models are really what we would refer to as end-to-end systems. You put in text, big model outcomes text on the other side, and there are a whole bunch of capabilities that have been pioneered, reasoning, scaling, post-training, reinforcement learning and so on. World models get to benefit that sort of tech tree, too.\nThere’ll be in the next six months a reasoning equivalent for world models. Should world models reason in physics and dynamics instead of text? Probably. We’re already on the journey of scale. World models are very tiny relative to language models today, and so we’re going to scale these things up to much bigger proportions.\nWe already implement mid post-training reinforcement learning to these models today. Everything’s just going faster and faster because—\nWhat does reinforcement training look like in this context? Is it when the robot falls over and you say, “Bad job”? How does that work exactly?\nNot quite. There are definitely interesting research paths to have real-world feedback loops. A robot does a dumb thing, it learns from that, repeat. But you’ll find obviously that in the physical world, that loop is really slow. If GPT had to do their [reinforcement learning] in the physical world, that would take forever to do it.\nSo it’s lots of stuff like how you can encourage the right rewards for these models. For example, we want to reward physics accuracy. How can we encourage a world model to be increasingly physics accurate? And what I mean by that is the model truly learning physics. You can expose it to environments, and those environments have rewards for physics. Even more rudimentary things like exposing it to properly written text.\nAt its base level, maybe it’s not good at imagining text, but if you expose it to a reward of better text, it can learn those things.\nOne of the things I’m really interested about, we’re in the middle of an endless debate about AI safety. Dario Amodei just published another blog post saying we should slow down.\nI saw.\nWhich he mostly does whenever Google gets ahead. Just going to lay that out.\nMaybe.\nI know Mustafa Suleyman, CEO of Microsoft AI, who has been on Decoder several times, and what he will tell you is control is the most important thing right now, and we need interpretability.\nYep.\n\n\n[Mustafa says] we should not allow models to speak in neuralese. You’re saying maybe world models shouldn’t reason in words. They should reason in physics or something else. How would you provide for interpretability in this context?\nI think that it’s important to know what world models are trained to do and what language models are trained to do and how they differ in that. How I think of this is that in our heads, we have cognitive intelligence and we have a world model, and the world model is kind of like our muscle memory. When you’re driving a car, you don’t think about driving a car. You just naturally have this incident.\nYou’re in a flow state.\nIn a flow state.\nMusic on.\nYou just know how to do it, right?\nYeah.\nIt’s very natural, but there are certain cognitive tasks where you have to say, “Okay, stop. Think about this. I’m going to reason through this. I’m going to think through this.” If you train a language model on lots of tasks that look like cyber attacks and that look like dangerous things, and then you allow models to reason and neuralese or whatever, that’s a very dangerous model.\nI think a world model’s training objective, on the other hand, is just different. We shouldn’t necessarily think of them as having the same risk profiles. But there are definitely risk profiles to world models. This is physical intelligence — it’s with us all, it’s physically in your proximity. It could do dangerous things.\nYeah. I feel like the danger of the Terminator scenario is much higher.\nYeah. Just because it’s physical.\nYeah.\nIt can manifest. We can’t just turn off the data center and everything disappears, there’s a physical robot here, although kill switches are becoming a thing and so on.\nIt’s a really important and necessary new frontier of research into the safety of physical systems. Driverless cars were a great starting point for that. The complexity of deploying a car that can drive 60 to 70 miles an hour in proximity to other humans, that’s been done. We have some prior. But these are now becoming more general systems, more intelligent systems. We have to figure that out.\nI want to take one minute and ask you the Decoder questions and then I want to talk about putting all this into practice. How many people is Odyssey today?\nJust over 80 people.\nAI labs are some of the most interestingly structured companies in the entire world. How have you structured Odyssey?\nBy interesting, you mean weird or—\nWeird.\nWeird.\nTruly, it’s like one guy, 50 agents, another guy.\n[Laughs] It’s true. It is exactly what’s happening. I wrote a memo called “Agents as Employees” very recently. So we may be one of the weird labs. What we have structurally is we have what we call frontier research, we have foundation model research and we have applied research. They all do things like they sound.\nFrontier research is working on very long time horizons. It’s working on very novel techniques, things like reasoning, for example. The foundation model research team is focused on how we can build a factory of foundation models that get increasingly capable over time. How can we scale these models to epic proportions? Applied research says these models are already really good at certain things, so let’s get that now into the hands of customers and have real world impact. Culturally, maybe we’re a little strange, but I think we’re also got a great bunch of folks.\nOf the 80 people, how is the split between those two tasks? How many people are on long-range stuff and how many people are trying to make it practical today?\nOn the research team it’s probably almost an even split among all three.\nThere is a ferocious competition for AI talent in this world. Is it just that “come work on robots” is a better pitch than “build the next vertical for Claude”? \n\nNo, I don’t think so. There’s also been this incredible explosion of physical intelligence companies. What is important is that if folks want to do actual novel research that they’ll look back on, I don’t know, 20, 30, 40 years from now and say, “I was a part of that,” they have to be in a place and environment where they can actually do those types of research bets.\nWe’ve got a good track record of providing that. There are going to be many places you can go work on language models, you can go work on tuning this model to deploy it and they’re cool companies. There are very few places where you can go work on general world models that learn reality and physics and crazy stuff.\nThe other Decoder question I ask everybody is about decisions. You have an awful lot of decisions to make at the bleeding edge of society and culture and then just running a company, raising money and spending it. How do you make decisions? What’s your framework?\nHow do I make decisions?\n“I ask the AI.”\nNo, no, increasingly not. No, I think earlier in my career, everything was an existential decision. Do or die. We’ve got to get this right. Your mind is in overdrive. Increasingly as I’ve aged a little bit, I think it’s important to have this understanding of what decisions are truly a one way door. You cannot come back from it. It’s so important that you have to get it right. Versus, “This decision is important, but let’s see what the team thinks. Let’s in fact encourage them to make a decision on this.”\nAnd importantly, one of our mantras in the company is that it’s okay to make a mistake, just don’t make it twice. Go make those decisions you can come back from, and make them really fast. If you make a mistake, just make sure you share it, make sure you learn from it, and share it across the company so we don’t make it again.\nOne of the things I’m really curious about when it comes to decisions, particularly for companies that are building models at the bleeding edge, is you have to spend a lot of capital on compute and on data. It sounds like there’s a burgeoning market for data. You have to evaluate a bunch of new data providers that appear to be showing up every day out of nowhere.\nEvery day.\nHow do you connect the dots between “we’re going to do a bunch of interesting research tasks that will enable new kinds of computing” and “I need to spend money today”? Because they don’t often seem in the same universe, but the practical reality is you have to deploy a lot of capital.\nOne of the things that went — what’s the right word — under-reported about OpenAI’s $10 billion round, way back in the day with Microsoft, was that they weren’t really just telling Microsoft, “We have this cool idea, this GPT thing. Give us some money. We’ll make it cool.” They were really showing scaling laws that said, “Hey, we now have evidence that if we scale a model with this amount of compute to these proportions, here are the capabilities you should expect out of that spend.” It was a very rigorous scientific exercise.\nWe do lots of small-scale experiments. We have a large cluster where people are running all types of experiments. When we’re ready to scale something to much bigger proportions, we expect to have scaling laws. We expect to have this understanding that with this amount of compute, what are we going to get out the other side? That rigor is a very important thing. That goes for data, too. You can’t just YOLO data spend. It’s very expensive. The same with compute time. So yeah, that’s how we think about it.\nThe interesting part is about data being expensive now, because for the first set of models the data was free. Whether or not it should have been free is the subject of ongoing litigation. But they basically scraped the internet. There were a handful of data sets they used to train that first set of models.\nYou have access to the same kinds of data. I know you train on video game footage, all this other stuff, but now it sounds like you need to fill out the gaps in your data set and the market for that is developing in all kinds of ways. Do you expect the cost of data to come down? Because if you have to contend with the cost of compute and the cost of data, then your inference charges are going to be very high. There are just economics here that I’m trying to understand.\nThere is definitely, I would say, capitalism playing out. Big labs need data, and the ecosystem rises to the challenge. All these companies start sprouting up doing creative things. All these companies now start selling data, but they’re also competing with each other to sell more data for these tasks at this price point.\nToday, yes, lots of this data that we buy is really quite expensive, but you have this ecosystem that’s also filling this very important gap, which is that there are just certain tasks, certain things that you can’t—\nYou put out requests? Do you say, “I need more videos of people knitting”?\nYeah, that’s the thing. I could email three data companies right now and tomorrow they would be collecting whatever task you could possibly imagine.\nAnd is that just plausible deniability for you? You say, “I need videos of Grand Theft Auto VI and I don’t want to know how you’re going to get it,” and it just shows up at your doorstep?\nNo, no. I mean, we license this data. They have to play by a whole set of rules on many facets of copyright and so on. But really it’s that these people, this ecosystem, can get really creative about this stuff. Because they’re all trying to win against each other, they’re all willing to do that.\nBut again, you would just be able to inspect the model. If you were able to say what tasks and what things are now in distribution for the model that they weren’t before, you’d see all kinds of stuff — people on production lines that you’d never see on YouTube or anywhere. So that sort of stuff is just really, really valuable.\nOne of the things I’m particularly curious about as world models develop is what those economics look like. This will be very reductive, but go with me for one minute. If I was starting a new company today, I would say one of the most lucrative things you could do is take a pretty cheap-to-run model, and just run around to a bunch of businesses and automate them with a cheap model.\nYou would pay almost nothing for inference because the costs have come down and you would get a bunch of AI benefits and you would become some sort of automation vendor and that would be great. Our frontier AI companies are all trying to build AGI, so they’re not doing that. But someone might do that along the way.\nThe fact that open-weight models are cheap to run or you can run the inference locally enables that potentially to exist. World models are not there yet. There’s no cheap-to-run open-weight world model that can just operate a robot. To make one, you have pretty enormous costs and just straightforwardly describing it. Is there going to be a point on the curve where there is an open-weight world model that is cheap to run that you have to compete with and what will that competition look like?\nThose exist today, meaning there are open-weight world models that can run on-device. Regardless of open-weight, it’s just that as long as you have this constraint of local hardware and you live with that constraint, you always just have one arm behind your back. Language models would not have turned out like language models have if they had to fit on a laptop at all times.\nSo you think world models are going to have to be local at all times?\nNo, no. World models can be local, but increasingly will be in the cloud. Meaning, robot brains beam down to robots from the cloud and data centers because we have Starlink now and we have big GPU clusters in close proximity to all these manufacturing facilities. I see no reason why you can’t have a big world model in the cloud doing all these tasks.\nThe thing that’s most important is that even with our most powerful models, and I’m speaking generally that the language models, the world models, the era of robotics we’re in is a really basic era. It’s like “pick up spoon, place spoon here” versus dextrous tasks that take 10 to 20 minutes that require faster-than-human speed.\nThe mental picture for me is a humanoid walks in the room, there’s Ikea furniture — 10 things from Ikea you’ve just bought. It’s all on the floor. It’s all disorganized. Can that humanoid just be told to build the furniture and it just does it? That’s the state and to do that skill I think is very important and we’re going to have to spend a lot of time and do a whole bunch of research to get there.\nLet me just ask you about that example because that’s the example that I think if you tell most people the robot is coming for your laptop job, that destabilizes the economy. If you tell most people a humanoid robot will do your dishes and build the furniture, okay, maybe we all look at that very differently.\nBut just where will the model live? Where will the inference take place? You’re going to have to beam a lot of video to a data center. The latency is going to have to be almost zero. I do not think our 5G networks today operate at that level of latency, although whether or not we won the race to 5G with China is an open question.\nThat’s a lot of ancillary technologies to enable the kinds of consumer products you’re describing. Whereas in an enterprise or manufacturing context, you can immediately control those variables. You can control the networking standard, you can control the latency, you can place the compute local. But then if you’re in a manufacturing context, why do you need a dextrous arbitrary task robot? Because you can control that as well. So how does that dynamic work?\nIt is interesting, just as a point on that. Talking to lots of folks that have spent enormous amounts of money on robots to automate their industrial processes, they’ve automated tons of stuff and lots of the low-hanging fruit is now handled by big robot arms moving stuff around. But they’re now increasingly worried about this long tail of stuff.\nI was talking to someone today who said, “One of the things they have is this robot that can do a unit of work, pick and place things like that, but it doesn’t have the concept of moving to a new place to start a new task.” So a human, when it’s done doing that task, has to physically intervene, place work in front of the robot, and now the robot does the work again.\nSo what is the gap between those things? You could argue it’s a sense of general physical intelligence that has more of an understanding than just “do the task.” It’s going to seek work, not just do the thing it’s told to do.\nYou realize it’s just a jump from there to the Terminator scenario. I will seek John Connor. It’s like right there.\nYeah, it’s a serious thing. I believe that this is alignment in lots of ways. To say “seek work and do no harm,” there’s a lot of work that needs to happen to make that work. But I generally think that it’s going to live in the cloud — big robot brains in the cloud — and that in industrial settings, if you are building an advanced industrial facility, you’re going to have ethernet, you’re going to have Wi-Fi, you’re going to have great connectivity. So the big robot brain can stream.\nIn a home, you’re right, there are going to be dead spots and things like that. But in a home, I think people are very willing to have a robot that moves slowly, but does interesting and useful things. In a manufacturing facility, it needs to be fast and reliable. At home, I have my humanoid, I tell it to unload the dishes. If it takes 30 minutes, do I care? Probably not. You can relax the latency constraint just that little bit in certain environments. We’ll see how it plays out.\nWhat’s the connection between the models you’re building and the actual physical instantiation of the robot? Do you need to work closely with the robot vendors? Are your models able to control any arbitrary actuator? How does that work?\nToday our models are what we’d call few-shot, which means that we need to provide the model with some examples of the embodiment, the sort of camera angles to expect and maybe some of the tasks that the robot can do. And then the model can say, “Okay, you’ve given me some examples. I can now do this thing.”\nWhat we’ve done is do that for robot arms, for humanoids, for driverless cars. We’ve done that for drones. With just a few examples, the model’s adapted to that physical embodiment. That’s the way it is today. In a reasonably short amount of time, these models will begin to be either one-shot or zero-shot.\nOne-shot would mean you just show a single example of what the robot perspective is and things like that. Zero-shot would be you could just place this world model in any physical embodiment and it would just figure it out. For example, let’s imagine we switched bodies for a second. Your body’s slightly different from mine. You’d know how to walk, you’d know how to interface with the world. Why should it be different for robots?\nCan we just sit in that example for one second? First of all, that’s the plot of several great movies. I’m just going through the greatest hits of my mind. That idea that you could put a model in any arbitrary piece of hardware, the thing that is just racing through my mind as I think about it is that those pieces of hardware have different physical limitations.\nYes.\nThe models we have today do a good job of faking learning through memory and [retrieval-augmented generation] and other techniques, but they don’t actually learn. You have to train another model to get the benefit of any learning it’s done.\nTo me, this feels very brittle. This is the inherent brittleness of next-token prediction is that there’s no learning happening here. Whether the next model gets so much smarter doesn’t matter to me as part of the ongoing AGI debate.\nFor world models, to me, it feels like they would have to learn. So if you and I switch bodies, I would have to learn to use your body in some way. If you take your model and put it in a different robot tomorrow, it would have to learn, “The motors to use whatever facility are stronger than the other motors here.” How does that process work? How does that learning work for a world model? Because the stakes feel even higher when you’re moving around in the physical world.\nSpecifically there would be this control system that sits on the robot, and then the brain is telling the control system, “Actuate this, do this, do that.” On one hand, that control system is this universal interface. Today, it’s not very standard, and so when you integrate a model to the robot, you have to do all this custom work to hook the thing up.\nTo zero-shot any physical embodiment, the model would just need to have learned from lots of physical embodiments and then spot patterns and things. I was talking to someone today about the build-out of robotics, and they don’t know what robots to buy because they keep being told that certain robots are good at certain things. You have to be very specific about the type of robot that you want. I can’t help but think that that is just a consequence of the intelligence being dumb today.\nIf I put grippers on your hands right now and said you can only use these two grippers, you’d probably be able to do something useful. It might take you a few bits of practice, but you’d be able to figure it out. But in robots, it doesn’t really work. They have to be very specific.\nMost things in AI will be solved with data and scale. We have enough examples of enough embodiments. The model will just figure out how to work bodies of many different types.\nHave you seen examples in your labs or in prototypes that have been those moments for you where you know you’re on the right path? What does that look like?\nYeah, there’s one in particular recently, which was this task of turning a lamp on. We put this lamp in front of the robot arms, two robot arms. There is a plug, but it’s unplugged. There is a plug socket on the table. There are two things that happen. One is that the model recognizes that to turn the lamp on, the lamp needs to be plugged into the plug socket. There’s no explicit instruction, just “I need to first plug this thing in.” That emerges from training, not from explicit instruction.\nThe second thing though — it’s hard to visualize without the video — these are two robot grippers and the plug is picked up by one arm, and it realizes pretty quickly that it’s not going to be able to get the plug into the plug socket as it’s trying. So the other arm comes, takes the plug off this arm, and reorients the plug. This arm comes back, picks it up, and now can plug it in the plug socket.\nIt looks very uncannily like a human would, which is you just manipulate things without thinking. You realize that this goes in here, and so you need to use your other arm to do this. We’re seeing lots of examples of this. To put it another way, we’re a long way ahead of the idea that robots are just like dumb “pick and place” machines. We’re seeing these emergent behaviors in these robots.\nJust to give me a sense of where we are on the curve, how long did that take? You said your robots can be very slow. And then how much compute did that cost you?\nThis model was a 14-billion-parameter world model, which, on one hand, is quite big for a world model, but in the scheme of language models, it’s subscale. Language models, the largest, are five- to seven-trillion parameters.\nIt costs a lot of R&D and money and training to train. That task I would bet is probably something like 20 cents — to plug in a lamp, which, on one hand, is really expensive. On the other hand, you ride the cost curve.\nIf I asked my eight-year old to plug in a lamp, she would charge me more than 20 cents.\n[Laughs] Yeah, I think I would probably charge more than 20 cents.\nThe reason I’m asking is, again, the economics at the end of the road are fascinating to me. Maybe we’re going to replace a whole bunch of physical labor with these robots, but maybe we won’t if it is so costly that it’s not worth it. There has to be a benefit or a benefit has to be very great in some other dimension [such as] reliability, amount of time the robot is willing to work. How do you think those economics will play out?\nFirst and foremost, you cannot compromise on intelligence. We’ve had industrial robots that can do basic tasks for a long time to many nines of accuracy. Let’s assume that the market is saturated for now. This next market is to solve intelligence. And then once you have big intelligence, what we’ve seen in language models is that that big intelligence trains the next generation of the small intelligence. And then you train the next big intelligence that trains the next generation of the small intelligence.\nYou just keep going round and round. Plus every time you train, you get all these efficiency gains, training infrastructure, data infrastructure, deployment data, all makes this go faster. So anyway, the second thing would be yes, you’ve got big intelligence. Now make intelligence more efficient through serving, through inference, and then go train a big model again and just repeat that process.\nIf you talk to leaders of the big labs, some of them will just casually tell you AGI is here. When [OpenAI’s] Greg Brockman introduced the last version of GPT, he was like, “Well, it’s AGI,” at the end of the call, and he hung up. It was literally the most casual declaration of AGI anyone’s ever heard.\nThey’re brought in on RSI, recursive improvement. One of the reasons for that is because their models can write software code, which is just a very useful task. It’s an economically useful task, but it’s also useful in the journey to AGI. World models probably can’t write software code unless you get the model to type on a keyboard. What does your version of RSI look like?\nOur version is robots that can build robots. It’s a recursive loop. You train the model to be great at manufacturing, to be dextrous, to gather materials, to be intelligent. It can train to then manufacture the next generation of robots.\nYou know what’s interesting about the AGI thing? Not to go back to self-driving cars, but in San Francisco, we have super intelligent drivers today. You can just look out in San Francisco, you’ll see Waymos everywhere, and Zoox now. There’s Tesla FSD everywhere. And then you go to, I don’t know, another town that bans self-driving cars and that doesn’t have them and you don’t have super intelligent drivers.\nOn one hand, Greg’s right, there is a super intelligence that is incredible and amazing, but yeah, you go to some industries, no one’s using it. I don’t know, it reminds me of some of the driverless car debates I had where people dismissed driverless cars without realizing this local expansion. Maybe that’s industry by industry.\nI live in New York where there are test Waymos and people have very skittish reactions to them. My friends who live in San Francisco say, “I think people like AI here more.” They’re more open to it because they just have these experiences all the time. But I’m curious, are you AGI pilled? Are you a believer that AGI is here?\nYeah, I am.\nI know you wrote a blog post talking about super intelligence and world models. There is a pretty big debate over whether you can get to, I don’t know, big AGI, the real AGI, without world models, without understanding the real world around you. My formulation of it is that I don’t believe that pure language is intelligence.\nThis formulation is under a lot of pressure as the models do more and more. But I truly don’t believe that pure language is the sum total of intelligence. The world models might be what adds to it. Do you foresee a world in which the frontier LLMs are working in concert with world models? Do you foresee a world in which they expand and take some of your market?\nDemis Hassabis, DeepMind’s… I don’t know what his title is these days. Founder?\nGuy.\n[Laughs] Yeah. Demis has talked at length about the need for world models in language and the need for there to be this working in concert with one another. One way you can see this is that a language model today is exposed to all of these RL environments, all of these tasks it’s said to get great at, and all of these environments today are handcrafted.\nAll these data companies, RL environment companies are cranking out tasks, like “here’s how to use Salesforce, here’s how to do this and that.” Language models get better at those tasks, but they’re very handcrafted, very specific.\nOne way to see a world model is that it’s the ultimate RL environment. You can place a language model in a world model, and the language model can be exposed to any task and any reward from being in that world model. That makes sense to me. That would take language models beyond where they are today.\nBut I think there’s a way that these two intelligences coexist. Using the human analogy, we have a world model in our mind that means muscle memory. We have cognitive intelligence. To be in the physical world, there is a connection between those two things sometimes. There’s a way they merge and live together for sure.\nThose live together to me. It feels like you have been wanting to talk about Freaky Friday, and I’ve been wanting to talk about Terminator this entire time.\nI haven’t seen Freaky Friday.\nIt’s a body switch movie, right? Isn’t that a body switch?\nYeah.\nWe got a yes from the audience. Face Off is the other movie that’s in my mind. What you’re describing is I’m just going to talk to a robot and it will understand what I want. It will reason out what it needs to do in the digital world and what it might need to do in the physical world, and off it goes.\nIt just occurs to me that the safety implications of that alone are off the charts because you have to solve alignment not in one domain, but in two.\nYes.\nAnd in the physical domain, there might not be monitorability in a way that makes sense in the same way that it does in the language domain. How would you impose even any set of rules, not even a regulatory structure, but just a set of common sense rules?\nThis, I believe, is this topic of alignment to human values, to human safety. And there are certain things you should say to the model, “You absolutely cannot do this,” just like you would to a language model to say—\nDo you think that kind of alignment works? I’ve had this debate with several people where infusing the model with a constitution Anthropic style, it might be effective, but it might have some very brittle limits.\nIt works to the extent that language models today are safeguarded. The language models we use are heavily safeguarded against us doing the things the world model can do. I think that works. If I was to try with Claude or GPT today to create a cyber attack, I’m very, very, very confident that that would not be possible with the safeguards that they put in place.\nBut I can go get some weird abliterated open weight model.\nYou could.\nRight. We all live in that world today.\nI see in physical intelligence the need then to have, on the physical robot itself, some redundancy. We did this in driverless cars, that if it just so turned out that the connection between the steering wheel and the actuators was broken, that there is a separate connector that’s there to pull the vehicle over to the side of the road.\nThere’s probably an equivalent in robots where on each robot, there is a physical constraint that prevents the robot from swinging their arms at a particular speed, from lifting mass that’s too heavy, and that’s physically constrained on the robot itself, regardless of our intelligence. You just need to solve this with a maraud of different things.\nThe safeguards are not just one thing the language model companies have done. There’s a series of systems that means that it prevents you from doing things. The same would be true of physical, but it’s definitely a highest stakes topic and something to absolutely get right.\nAs I talk to people who have lived and worked with humanoid robots, the fact that they’re heavy comes up a lot.\nYeah, absolutely.\nThere’s a lot of mass moving in your home.\nThey can fall on pets, fall on kids. It’s a real thing, for sure.\nHow do you account for that in the model itself? Or is that a separate control system as you’re describing?\nNo, not to pass the buck, but that’s mostly on the robot itself because the robot can die anytime, the battery dies or something like that. The robot itself needs to have a series of redundancies to say, “Oh, all my power went. I’m not just going to collapse on the floor. I’m going to go to a safe state. That safe state I can be around humans in.” That’s necessary for the robot companies to build.\nThat is an extra dimension because at least now when I use GPT or Claude, I’m just interfacing between GPT or Claude. With robots, you could be interfacing with multiple different systems. You have multiple manufacturers of robots in your house and different tasks and things like that makes it more complex.\nI feel like you can’t have a conversation about AI in 2026 without talking about China for at least five minutes.\nWe’re talking a lot about robots. They’re all made in China. The actuator industry alone is dominant in China. Maybe some set of American industrial policies will boost manufacturing here over time. Who knows? But you’re describing a model that will ultimately control hardware that is by and large made in China.\nHow does that work? Do you feel the same race with China pressure as the frontier AI labs?\nI think increasingly, in particular the last six months, there’s been this real surge of American and Western robotics companies building humanoids, building robot arms, building new types of robot. They have foreseen, and it didn’t take a genius really to foresee, that there are going to be limitations placed on the ability to buy Chinese hardware or utilize Chinese hardware.\nThat makes sense. It’s a physical thing in homes with cameras. That sounds like something that should be built in the U.S. The ecosystem has risen to the challenge of that and now we have many options for other humanoids and things like that.\nI want to end by just trying to sketch a picture of a computer with you. I’m very curious what a computer looks like five years from now. The entire Verge is built on the idea that computers are going to be phones. We had desktop computers, we made smartphones, and everything will change around the smartphone. I knew what 15 years of our coverage looked like.\nI have no idea what a computer looks like five years from now. There’s some version of a computer that looks exactly the same as a MacBook today and I’m running deterministic code on an ARM processor and that’s great. There’s some version of a computer where every single thing that happens is sent to a frontier model to write bespoke code from scratch.\nThat seems inefficient, but it also seems like what at least a dozen companies are building right now.\nThere’s another version of a computer where I talk to a frontier LLM and it communicates with your world model to accomplish some task. Maybe that task is using a deterministic computer in the form of a manufacturing line. There’s something about the computer system right now that I don’t know where the logic lives. I don’t know where the processor lives. I don’t know where the data lives. And then you have a robot arm.\nIn five years, what does the computer look like to you?\nI think it’s close to the Holodeck.\nOkay.\nThe idea that we can simulate worlds that are useful, interactive, beautiful, inspirational. I think that’s increasingly likely how we interface with machines.\nSo will I live in a virtual world? Or the machines will live in a virtual world?\nThe machines will be in the physical world and this is not dystopian, like we’re… What’s the Pixar movie with the overweight, obese people?\nWall-E.\nWall-E.\nOr also the Metaverse, I believe was another version.\nIt’s whatever we make it and we can make it amazing. I think on one hand, writing code superfast actually feels more Terminator to me than anything else.\nReally?\nThe idea that it could mega-speed code of anything that you could possibly imagine. I agree with the sentiment that that doesn’t feel like the future, to architect a system that’s just rapidly spewing out code. We can bypass that.\nThat’s why world models make sense to me. Our sensory inputs are the world, that’s what the world models are learning from, and thus they can simulate experiences that are useful, whether for robots or for humans. I see no reason why that shouldn’t exist.\nLet me push on this just one more time. I have this concept that I call “software brain” where anybody who interacts with a frontier model for long enough begins to see the world as a series of databases on the internet.\nYeah, that’s true.\n[Google CEO] Sundar Pichai has looked at me and literally said, “The web is just a series of databases.” And then you could get rid of the front end. Demis Hassabis says, “Maybe we’ll get rid of all the front end interfaces and our agents will just go poke at databases online and then we’ll rule the world.”\nIf you collapse humanity into a series of databases online, many things get flattened away. There’s some corollary to software brain in what you’re saying here, right? That the world model can simulate the next state in a digital simulation of the real world and then bring that into the real world and do something. Instead of “the world is a series of databases,” it’s like the world is a series of levers.\nThe world model will go and push all the buttons in the appropriate order and that will be how we affect action in the real world. That’s still an abstraction. It still creates an abstraction layer over reality.\nPart of my question is where does the computer live? And to what abstraction do we operate the computer? And the other one is like, “…And then what are we going to do?” How do you see that playing out?\nI’m the biggest Apple fanboy in the world. I grew up idolizing Steve Jobs and every Macworld WWDC. The reason I did that is that there was all this craft in the software that Apple built. The difference between Windows and Mac was the fact you had this experience that felt beautiful, well-thought-out.\nI think what I do feel about software today, increasingly — I know it’s easy to characterize as “slop,” but everything’s just looking the same. Everyone’s building the same thing.\nYou see the small caps and you know exactly where they came from.\nSee the small caps, 001, 002, these tells, right? I think increasingly, those will be worked out by the models. We’ve seen this over time. But I just can’t help but feel that, again, it’s not the leap that we were hoping it would be when growing up.\nYou picture sci-fi, and I don’t think you felt you wanted to be using software that is instantaneously generating websites. That doesn’t feel like the future. Again, I come back to the Holodeck as this more romantic, immersive, useful, new thing. That’s what I want, but I’m sure there’s lots of people that want [that].\nThis is my last question. When will we get to use a robot powered by one of your world models?\nYou can actually use this right now. If you came to our office, you’d see robots doing interesting things.\nJust plugging in lamps all day long?\nPlugging in lamps.\nI mean out in the world, mainstream.\n20 cents each time it does it.\nYou should build a coin operated lamp machine.\nWe should.\nThink about it.\nThat’s a great idea.\nAt a quarter, you’re going to make a tiny profit.\nYou just look at AI historically, you go from a thing that can do things sort of intelligently to a thing that can do a thing reliably, very intelligently. The time spent for that now is something like three months. You just have to look at language models to see what they were bad at three months before and three months now. They’re very good at certain things. The same will play out now in world models. You’ll see things where it works, but it could be faster, it could be smarter, more reliable.\nBut I have to ask you the version of the self-driving car question I asked everybody.\nYep.\nThat was always, when will I see a car without a steering wheel? Maybe that’s today. When will I see a robot just out in the world doing stuff, running on a world model?\nI think the true test of this is a humanoid in the home. It’s trust, it’s intelligence, all these things. In less than a year, you’ll have people in pockets of the country with a humanoid in their house, unloading dishwashers, cleaning up their kids’ rooms, tasks like that. Less than a year.\nAll right. Well, I’m holding you to it because I want that robot.\nPlease do.\nOliver, thank you so much for being on Decoder.\nThank you so much.\nQuestions or comments? Hit us up at decoder@theverge.com. We really do read every email!",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "19df413e2449fd344a29c25f9366bc8532e1b43d",
+      "title": "Communities in Atlanta are still recovering from the storm that hit Florida's coast",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-5078415/communities-in-atlanta-are-still-recovering-from-the-storm-that-hit-floridas-coast",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-05T14:22:41.000Z",
+      "summary_90w": "",
+      "raw": "Inland communities far from the Florida coast are still recovering from flooding caused by Tropical Storm Debby.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "edeb89a433b0f0cae6dd7771bc76d0ef6ea3e4d9",
+      "title": "Germany returns ‘lost’ stone age artefacts stolen from Greece by Nazi official",
+      "url": "https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-05T14:07:48.000Z",
+      "summary_90w": "",
+      "raw": "More than 8,000 objects, thought to be missing for decades, were excavated from cave near Thebes during occupation\nThe German state of Saxony-Anhalt has returned more than 8,000 stone age artefacts excavated by a Nazi archaeologist from a cave in Greece near Thebes in 1941, Greek authorities have said.\nFor decades the artefacts, which consist of 8,086 stone and three bone objects, 29 pottery shards and 677 bone fragments, were thought to be lost.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "3e786faff5df52560fbc0155d758cf669a7306df",
+      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
+      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-05T13:49:14.000Z",
+      "summary_90w": "",
+      "raw": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency\n\nWhy has MI6 chief issued warnings about Russian AI cyber-attacks?\n\nThe head of Britain’s foreign intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare.\nBlaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.”\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "b2f0d1314034f4c25bb7494440f4e6358ac7d6a6",
+      "title": "After the Burnham bounce, is this week the government's first wobble?",
+      "url": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T13:30:12.000Z",
+      "summary_90w": "",
+      "raw": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "42572ecb77afc8c1b324f7ae868b7c326b52c30a",
+      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
+      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-05T13:01:34.000Z",
+      "summary_90w": "",
+      "raw": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports\nTwenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.\n“A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "bc4948da7c358e665a113d0ae4873e9c0017483d",
+      "title": "A great new app for saving almost anything",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-05T13:00:00.000Z",
+      "summary_90w": "",
+      "raw": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodgers and Blade Runner 2099, watching Blade Runner 2099 and a bunch of old Bond movies during late-night baby feedings, using Claude Code to finally hack Workflowy into my perfect outlining app, playing Little Wordy every morning, reading a fascinating history of the telephone, fighting with John Gruber about social media on The Talk Show, finally  …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "70c809c48ec1bc290c2c205fcc6cf2702298deab",
+      "title": "Solitaire is having a moment",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-05T13:00:00.000Z",
+      "summary_90w": "",
+      "raw": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks there has been a handful of new iterations of the game that have sucked me right back into obsessively stacking cards.\nFirst up is Solitaire(ish), an Apple Arcade exclusive from the internal development team at Playstack, the indie publisher behind a little game called Balatro. The two games have a lot in common. Solitaire(ish) shares some core fun …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "825f26afe1e1026e0366ecb4938bb362b27b9b13",
+      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+      "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-05T12:57:42.000Z",
+      "summary_90w": "",
+      "raw": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+      "topics": [
+        "World"
+      ]
+    },
     {
       "id": "8bd03834526ce675182a3fdcb96507b1bd6a9ad8",
       "title": "Bloomberg News' David Pan on Bitcoin's crash and AI threats to crypto security",
@@ -13,6 +507,19 @@
       "raw": "NPR's Eyder Peralta talks to David Pan of Bloomberg News about the recent crash in Bitcoin prices and fears that advances in AI could put the safety of the virtual currency at risk.",
       "topics": [
         "Technology"
+      ]
+    },
+    {
+      "id": "e5301f35c1ad50358e807fa0f16143d62807938d",
+      "title": "Florida Commissioner George Kruse on how property tax cuts impact local budgets",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6063625/florida-commissioner-george-kruse-on-how-property-tax-cuts-impact-local-budgets",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-05T12:39:58.000Z",
+      "summary_90w": "",
+      "raw": "NPR's Eyder Peralta speaks with Manatee County Commissioner George Kruse about the budgetary impacts of a Florida constitutional amendment that cut property tax revenues.",
+      "topics": [
+        "World"
       ]
     },
     {
@@ -29,58 +536,6 @@
       ]
     },
     {
-      "id": "00d160a730dcb0e4c807ae4a8008b1ae7e365200",
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T12:28:39.000Z",
-      "summary_90w": "",
-      "raw": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "ece5cf074f1873d927b99c4c5d63ab6016f7db45",
-      "title": "Are weather forecasts predicting a cold snap next week?",
-      "url": "https://www.bbc.co.uk/weather/articles/cry49wkjnzzwo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T12:25:29.000Z",
-      "summary_90w": "",
-      "raw": "Sarah Keith-Lucas looks at whether there's any cold or snowy weather in the forecast for the rest of December.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "43ca7367a72618422607de4284747957a14d50ca",
-      "title": "Bare-knuckle boxer dies after collapsing during fight",
-      "url": "https://www.bbc.co.uk/sport/articles/cmzx94w3wr1lo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T12:10:47.000Z",
-      "summary_90w": "",
-      "raw": "Polish bare-knuckle boxer Janusz Magdon dies after collapsing during a fight against Jordy Famboum.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "65b4340dd35eb558827a92e5f9f45960058bedc9",
-      "title": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-      "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-05T12:07:15.000Z",
-      "summary_90w": "",
-      "raw": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "86a1855f68b82ccfc0ed885d3fe7ba81c2d25e28",
       "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
       "url": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
@@ -89,58 +544,6 @@
       "published": "2026-12-05T12:00:00.000Z",
       "summary_90w": "",
       "raw": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "2e85b3299bc6649facced313f33b78d39bff1181",
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T11:46:11.000Z",
-      "summary_90w": "",
-      "raw": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "4d17df94b6fe039617462ca8c9f2c10f9d2c3a62",
-      "title": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
-      "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-05T11:39:34.000Z",
-      "summary_90w": "",
-      "raw": "António Guterres points to Tehran’s status under NPT treaty as he calls for his successor to defend UN charter\nThe Iran-US conflict can be settled if Iran reopens the strait of Hormuz in return for the US accepting that Iran can enrich uranium domestically, António Guterres, the outgoing UN secretary general has said.\nIt is rare for international diplomats to assert that Iran, as a signatory to the nuclear non-proliferation treaty (NPT), retains a right to enrich uranium, as long as it is not enriched beyond 3.75% and is subject to UN inspection.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "3e786faff5df52560fbc0155d758cf669a7306df",
-      "title": "MI6 chief warns of ‘catastrophic risks’ of AI and Russian use of cognitive warfare",
-      "url": "https://www.theguardian.com/technology/2026/dec/05/ai-warfare-mi6-chief-blaise-metreweli-warning",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-05T11:28:06.000Z",
-      "summary_90w": "",
-      "raw": "Blaise Metreweli says use of artificial intelligence is bringing frontline ‘ever closer to home’ and calls for humans to retain agency\n\nWhy has MI6 chief issued warnings about Russian AI cyber-attacks?\n\nThe head of Britain’s MI6 intelligence agency has warned of the “potentially catastrophic risks” of AI, including greater Russian use of cognitive warfare.\nBlaise Metreweli said war was “spreading into new dimensions”, including “into space and below ground”. She added: “The frontline has edged ever closer to home, with drones, sabotage, assassination plots, cyber and cognitive warfare designed to divide us and disrupt our democracies.”\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "42572ecb77afc8c1b324f7ae868b7c326b52c30a",
-      "title": "Twenty-six killed in China after truck catches fire in expressway tunnel",
-      "url": "https://www.theguardian.com/world/2026/dec/05/twenty-six-killed-in-china-after-truck-catches-fire-in-expressway-tunnel",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-05T11:24:02.000Z",
-      "summary_90w": "",
-      "raw": "Victims trapped in tunnel in Fujian province after truck tyre catches fire and ignites cargo, state media reports\nTwenty-six people have died after being trapped in a burning tunnel on an expressway in China after a truck caught fire, state media has reported.\n“A heavy duty semi-trailer truck caught fire, trapping vehicles and people” in the Jikeng tunnel on the Shenyang-Haikou expressway in the eastern province of Fujian at about 11.50pm on Friday, the state broadcaster CCTV reported on Saturday.\n Continue reading...",
       "topics": [
         "World"
       ]
@@ -180,32 +583,6 @@
       "published": "2026-12-05T10:43:08.000Z",
       "summary_90w": "",
       "raw": "Gunmen have attacked a mining camp in Balochistan, Pakistan, killing four civilians and a security force member. A top official said Saturday that about two dozen people, including foreign nationals, are still held hostage.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "9fb0dd7739094151d23b57dcc8256a675450e469",
-      "title": "Rees-Zammit adds to Wales' Six Nations injury worry",
-      "url": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T10:27:55.000Z",
-      "summary_90w": "",
-      "raw": "Wales have early Six Nations injury concerns after Bristol wing Louis Rees-Zammit and Ospreys scrum-half Reuben Morgan-Williams limp off.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "eadd81073cb3a21ae8badbd004039e5e4e700c7f",
-      "title": "Batman's bike from The Dark Knight sells for £567k",
-      "url": "https://www.bbc.co.uk/news/articles/cqvg2drp11xvo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T10:20:11.000Z",
-      "summary_90w": "",
-      "raw": "Christian Bale's Batman Begins costume sells for a record fee at the same auction.",
       "topics": [
         "World"
       ]
@@ -263,19 +640,6 @@
       ]
     },
     {
-      "id": "0d6594575a29e8d07ec1742039c51ff75773fe98",
-      "title": "For some patients, psychedelic treatment brings new troubles",
-      "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-05T10:00:00.000Z",
-      "summary_90w": "",
-      "raw": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "b5af65c35a8cbf7d213a6f54ff1ae86da3c9f5b1",
       "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
       "url": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
@@ -284,6 +648,19 @@
       "published": "2026-12-05T10:00:00.000Z",
       "summary_90w": "",
       "raw": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "0d6594575a29e8d07ec1742039c51ff75773fe98",
+      "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
+      "url": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-05T10:00:00.000Z",
+      "summary_90w": "",
+      "raw": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
       "topics": [
         "World"
       ]
@@ -305,11 +682,11 @@
       "id": "3b5e799770fcd5f79a2ef2c93281dc52ffb4c765",
       "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
       "url": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
+      "source_id": "bbc-world",
       "source_name": "BBC News",
       "published": "2026-12-05T08:54:40.000Z",
       "summary_90w": "",
-      "raw": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
+      "raw": "The Fort Hood attacker's death by firing squad was the first military firing squad execution since 1945.",
       "topics": [
         "World"
       ]
@@ -323,32 +700,6 @@
       "published": "2026-12-05T08:53:14.000Z",
       "summary_90w": "",
       "raw": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "ba0de11ba37feca45f49098a10d567a5ae693dcc",
-      "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
-      "url": "https://www.bbc.co.uk/news/articles/ckdd1g1l4zg4o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T08:53:13.000Z",
-      "summary_90w": "",
-      "raw": "Kath Main's winning ticket was accidentally thrown away before a six-month investigation confirmed her claim.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "06a3bf9996952f9ae8d84635649f7b69b8340867",
-      "title": "Bancroft in Test contention despite Cummins issues",
-      "url": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T08:29:27.000Z",
-      "summary_90w": "",
-      "raw": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
       "topics": [
         "World"
       ]
@@ -375,19 +726,6 @@
       "published": "2026-12-05T06:56:25.000Z",
       "summary_90w": "",
       "raw": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "1c09e36396de63c91b38ea677aff2bdba42db876",
-      "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-      "url": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T06:47:58.000Z",
-      "summary_90w": "",
-      "raw": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
       "topics": [
         "World"
       ]
@@ -432,58 +770,6 @@
       ]
     },
     {
-      "id": "21a8145b47f83b68e66f0582c66dcfaf28754b7d",
-      "title": "Hugh Jackman's Norwich City investment: how he fell for an unfashionable club",
-      "url": "https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T06:02:09.000Z",
-      "summary_90w": "",
-      "raw": "Hollwood actor Hugh Jackman is expected to take a stake in Championship club Norwich City.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "93123432994d0eea2eea7d765536d95213f7ce3d",
-      "title": "Trump picks UN Ambassador Mike Waltz, who added a journalist to a Signal chat, as press secretary",
-      "url": "https://www.npr.org/2026/12/05/g-s1-157657/trump-picks-un-ambassador-mike-waltz-who-added-a-journalist-to-a-signal-chat-as-press-secretary",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-05T05:33:26.000Z",
-      "summary_90w": "",
-      "raw": "United Nations Ambassador Mike Waltz who left a top national security post last year after he inadvertently added a journalist to a sensitive chat on Signal about strikes on Houthi rebels, will be the next White House press secretary.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "4b26e9e98a3441dd2a706e89d4f03e61db87faa9",
-      "title": "Mayor Luke Campbell quits Reform UK",
-      "url": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-05T05:10:55.000Z",
-      "summary_90w": "",
-      "raw": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "1f9036afad7dcdaa6628b93ae013374fdabec8c8",
-      "title": "Rivalries, rifts and an electoral rout: the chaotic demise of Podemos",
-      "url": "https://www.theguardian.com/world/2026/dec/05/demise-podemos-spain-election",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-05T05:00:16.000Z",
-      "summary_90w": "",
-      "raw": "Pablo Iglesias and his anti-austerity party upended Spain’s bipartisan political system. Then everything fell apart\nIn January 2020, a ponytailed, leftwing former university lecturer with a nice line in rallying cries – “you don’t take heaven by consensus, you take it by force” – cemented his party’s extraordinary rise from protest camps to parliament by becoming one of Spain’s deputy prime ministers.\nOver the course of six short years, Pablo Iglesias and his anti-austerity Podemos party had succeeded in upending the country’s bipartisan political system and had even briefly threatened to overtake the Socialists as the dominant party of the Spanish left.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "4bab67a34ad7f988c011feede1d78d3efa19749a",
       "title": "At least two Australians among miners taken hostage in Pakistan",
       "url": "https://www.theguardian.com/australia-news/2026/dec/05/at-least-two-australians-among-miners-taken-hostage-in-pakistan-reports-ntwnfb",
@@ -513,13 +799,13 @@
       "id": "63a5f53530d620dcba966c28cf3ca1ac44f19a3e",
       "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
       "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
+      "source_id": "npr-tech",
+      "source_name": "NPR Topics: Technology",
       "published": "2026-12-05T03:49:54.000Z",
       "summary_90w": "",
       "raw": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
       "topics": [
-        "World"
+        "Technology"
       ]
     },
     {
@@ -539,24 +825,11 @@
       "id": "e1748735de58ffa971e1e881c0cf6469f44679f8",
       "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
       "url": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
+      "source_id": "bbc-world",
       "source_name": "BBC News",
       "published": "2026-12-05T03:44:06.000Z",
       "summary_90w": "",
       "raw": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "cbe6a091e3bb4014c9a99099efeed6defd3f23ee",
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-05T02:34:15.000Z",
-      "summary_90w": "",
-      "raw": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
       "topics": [
         "World"
       ]
@@ -578,13 +851,13 @@
       "id": "ad1c1e1c2f9937bccceab3a7fa976403e57acf57",
       "title": "The biggest revelations of Jensen Huang's week in Washington",
       "url": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
+      "source_id": "bbc-tech",
       "source_name": "BBC News",
       "published": "2026-12-05T02:08:26.000Z",
       "summary_90w": "",
       "raw": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
       "topics": [
-        "World"
+        "Technology"
       ]
     },
     {
@@ -609,19 +882,6 @@
       "published": "2026-12-05T01:32:28.000Z",
       "summary_90w": "",
       "raw": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "bfeb9681ff0676de802a19642faa61136d99737f",
-      "title": "Second US judge blocks Trump's plan to build giant arch ",
-      "url": "https://www.bbc.co.uk/news/articles/cwg7lymzrx1do?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-05T01:32:05.000Z",
-      "summary_90w": "",
-      "raw": "The judge's order places a temporary ban on construction, adding to another ban already in place from a separate judge.",
       "topics": [
         "World"
       ]
@@ -692,19 +952,6 @@
       ]
     },
     {
-      "id": "9f12b38d16e1ed473a16478ad24411ffa58cae98",
-      "title": "Relax rules on under-16s working to boost Christmas jobs, Tories say",
-      "url": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-04T23:45:37.000Z",
-      "summary_90w": "",
-      "raw": "The party wants under-16s to be allowed to work until 21:00 and a two-hour limit on Sunday shifts to be axed.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "175b0aa52e1451143b7d682f4ed3215c0a508c9e",
       "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
       "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
@@ -744,19 +991,6 @@
       ]
     },
     {
-      "id": "54cb3d776a56f07f97b16defa04c6462dfe28e83",
-      "title": "Drugs aren’t good for everyone",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-04T22:57:14.000Z",
-      "summary_90w": "",
-      "raw": "I blame Burning Man. | Photo: Andrew Harnik / Getty Images\t\n\nYou know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will say it: Some people should not do drugs.\nSerious practitioners will tell you about \"set and setting\" - for psychedelic drugs, your mindset and where you are determine what the trip will be like. (It's often why people want ayahuasca shamans, licensed therapists, or other types of trip babysitters on hand.) It's also not a secret that for some people, drugs can lead to psychotic breaks or other mental healt …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
       "id": "82746d557295be06ece6be16bf68f23b0b3337e1",
       "title": "Yo is back to remind us of a time when the internet was fun",
       "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
@@ -778,32 +1012,6 @@
       "published": "2026-12-04T22:07:35.000Z",
       "summary_90w": "",
       "raw": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "3db4acb0cff7d80eb2c961be701b658598e6dc6a",
-      "title": "Trump posthumously pardons jazz legend Billie Holiday",
-      "url": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-04T21:55:57.000Z",
-      "summary_90w": "",
-      "raw": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "47b82b52be2ed8cdc46101c82c927bb760295d1a",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-04T21:42:36.000Z",
-      "summary_90w": "",
-      "raw": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Exploration Rover (VIPER), which is designed to search for ice and other resources in the Moon's South Pole region.\nIts press release says Garcia tried to sell the wheel on Facebook Marketplace for $2,000 in June 2025. He ended up deleting the listing, but not before a NASA employee reported it to the Johnson Space Center. Law enforcement then identifi …\nRead the full story at The Verge.",
       "topics": [
         "Technology"
       ]
@@ -835,32 +1043,6 @@
       ]
     },
     {
-      "id": "3a06f8d6e9dfd1dde132e3ebaeff42e6234bbd64",
-      "title": "Federal court allows Kennedy Center's main building to close for renovations",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-04T20:55:52.000Z",
-      "summary_90w": "",
-      "raw": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public interest.\"",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "68b8037d4618ec388f4bb44f83785dabb92f1252",
-      "title": "Cuba condemns plane dropping leaflets for 'violation' of its airspace",
-      "url": "https://www.bbc.co.uk/news/articles/cm894q94xy08o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-04T20:54:46.000Z",
-      "summary_90w": "",
-      "raw": "President Miguel Diaz Canel said the incident in Cuba's capital Havana was \"a clear counterrevolutionary provocation\".",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "ec2a15698833e38a2a290c1737da0d871013ff52",
       "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
       "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
@@ -882,45 +1064,6 @@
       "published": "2026-12-04T20:03:12.000Z",
       "summary_90w": "",
       "raw": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "950d8b681df90867ab1efcf251661c8bb6c81eff",
-      "title": "Supreme Court upholds execution of Nidal Hasan, Fort Hood shooter",
-      "url": "https://www.npr.org/2026/12/04/nx-s1-6063981/fort-hood-execution-nidal-hasan-scotus",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-04T19:43:17.000Z",
-      "summary_90w": "",
-      "raw": "Hasan and his legal team had filed an emergency request to halt the execution late Wednesday night.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "89d2a35976f430f5eea1ae8d5026b433d64ddb6c",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-04T19:27:07.000Z",
-      "summary_90w": "",
-      "raw": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling.\nThis year, we spent hours collecting our favorites to help you get ahead of your holiday shopping. This list has everything: minimalist smart rings, Play-Doh flowers, sleek beat machines - you name it. Whatever your needs, no matter how demanding the recipient, you'll find something exceptional below for that special someone on your li …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "3dc5345e320a5dd1f92c0d24bc3aa51b3fbc279b",
-      "title": "‘Bursting with pride’: Dublin buzzes for Jonathan Anderson’s Dior show",
-      "url": "https://www.theguardian.com/fashion/2026/dec/04/dublin-buzzes-for-jonathan-anderson-dior-showcase",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-04T19:14:04.000Z",
-      "summary_90w": "",
-      "raw": "Creative director uses distinctly Irish beetled linen and Donegal tweed at brand’s first ever show in Ireland\nOn Duke Street in the heart of Dublin, a Dior billboard announcing the brand’s first ever fashion show in Ireland has become the hottest selfie-spot in town.\nAs Trinity College’s Old Library was being transformed into a catwalk venue with seating for 200, the Pygmalion bar and restaurant a few streets away was preparing to host a watch party for the show, while outside the Shelbourne hotel a crowd had gathered hoping for a glimpse of the front-row guest Sabrina Carpenter.\n Continue reading...",
       "topics": [
         "World"
       ]
@@ -952,32 +1095,6 @@
       ]
     },
     {
-      "id": "a806831ea03d5e3c8375ffcfa85ea40a6fdd0299",
-      "title": "Burnham and Macron rebuke Russia’s ‘crude disinformation’ over supposed Kaliningrad plot",
-      "url": "https://www.theguardian.com/world/2026/dec/04/burnham-and-macron-rebuke-russia-for-crude-disinformation-over-supposed-kaliningrad-plot",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-04T18:49:14.000Z",
-      "summary_90w": "",
-      "raw": "British and French leaders vehemently deny the existence of purported leaked phone call seized upon by the Kremlin\nAndy Burnham and Emmanuel Macron have issued a joint rebuke to Russia over its “crude attempt at disinformation” after the Kremlin threatened retaliation over a supposed leaked phone call it claimed showed them plotting to seize Kaliningrad.\nDowning Street and the Élysée Palace published a joint statement saying they vehemently deny the existence of any such call. They described it as a “new low for the Kremlin and clearly a tactic to distract from our efforts to secure a just and lasting peace in Ukraine and Russia’s ongoing attacks on Ukrainian civilians”.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "4e02ed2490cfa889c35ed9c4dedbbffaf18338b5",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-04T18:45:03.000Z",
-      "summary_90w": "",
-      "raw": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the hearings thinking there had been \"nothing criminal, certainly.\"\nJust one day earlier, Trump told The New York Times that \"Republicans should do whatever they want to do to feel comfortable\" while questioning Huang, prompting speculation that Trump was backing away from him. \"I want the total truth to come out,\" Trump said. \"Whatever the truth may be, I want that to come out.\"\nBut Trump isn't writing Huang off yet. Somehow, Trump …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
       "id": "9cde0fad567d76a18b9125d006f11262a21a98a5",
       "title": "Thousands flock to Cuban beach in search of shipwreck’s washed-up goods",
       "url": "https://www.theguardian.com/world/2026/dec/04/cuba-cargo-ship-wreck-halima",
@@ -986,19 +1103,6 @@
       "published": "2026-12-04T18:38:47.000Z",
       "summary_90w": "",
       "raw": "Chocolate, beer, cigarettes and electrical goods were among items strewn along coast after cargo ship sank in storm\nThousands of people flocked this week to a stretch of beach west of Havana strewn with everything from chocolate gold coins to cans of beer, Marlboro cigarettes and rechargeable fans ⁠after a container ship sank 3 miles (4.8km) off Cuba’s north coast.\nThe Cuban government announced on Thursday last week that Halima, carrying 208 containers and 16 crew members from Egypt and Indonesia, had been wrecked in a storm west of Mariel, the country’s largest container port ⁠and a hub for ⁠cargo entering Cuba. Two crew members are known to have died and one is missing. The cause of the wreck is under investigation.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "27c5d4d59ec169f47f49690cc1137daf4fb497a9",
-      "title": "Russia's claims of Burnham-Macron call 'a new low', say UK and France",
-      "url": "https://www.bbc.co.uk/news/articles/ck987p066nllo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-04T18:34:47.000Z",
-      "summary_90w": "",
-      "raw": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
       "topics": [
         "World"
       ]
@@ -1014,45 +1118,6 @@
       "raw": "The Dumfries House Principles focus on responsibility and human-centred AI after meeting with tech leaders.",
       "topics": [
         "Technology"
-      ]
-    },
-    {
-      "id": "21a6cb4d8951271054e32f778869f00d7f17ece8",
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-04T18:19:52.000Z",
-      "summary_90w": "",
-      "raw": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "7883b7df236b26b0101419883c0efa61da715dd0",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-04T17:53:03.000Z",
-      "summary_90w": "",
-      "raw": "The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge\t\n\nBlack Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard AirPods 5 are now on sale at Amazon, Best Buy, and Target for $99 ($30 off), which is the best price we’ve seen on Apple’s cheapest — and most feature-packed — set of entry-level earbuds to date.\nApple AirPods 5\n\nWhere to Buy:\n\n $129 $99 at Amazon\n $129 $99 at Best Buy\n $129 $99 at Target\n\nNormally, we wouldn’t recommend picking up the base AirPods 5 over the higher-end model that comes with a wireless charging case and swipe-based volume controls for $149. That said, if you can live without both, the standard AirPods 5 still pack great sound, live translation with an iPhone 15 Pro or later, and good active noise cancellation, even if they don’t rival the kind of ANC or noise isolation you might get with a sealed pair of earbuds like the aforementioned AirPods Pro 3. They also have adaptive audio and an effective transparency mode designed to keep you clued into your surroundings, which, in our testing, made it sound as though we weren’t wearing earbuds at all.\nAirPods being AirPods, half the appeal still lies in their attractive ecosystem tricks and the way they seamlessly integrate with other Apple products. Wireless earbuds like the Soundcore Liberty 4 NC and the Nothing Ear 3A sound nearly as good and can be found for less, but they don’t offer Find My support for when you lose them, nor do they support head-tracking spatial audio and automatic device switching. Plus, with iOS 27, Apple added a three-band EQ for those who want to fine-tune the sound profile. Now, if only Apple would do something about their measly five hours of battery life (with ANC on).\nRead our full AirPods 5 review.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "89cea921ede62df0e5feaf2689f8626fd70c6111",
-      "title": "Chris Hemsworth charged at by man at Avengers event",
-      "url": "https://www.bbc.co.uk/news/articles/ck9q8prpge2xo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-04T17:17:58.000Z",
-      "summary_90w": "",
-      "raw": "Australian police have charged a 27-year-old with causing public nuisance.",
-      "topics": [
-        "World"
       ]
     },
     {
@@ -1082,32 +1147,6 @@
       ]
     },
     {
-      "id": "b3b3c9618e2fdce0402d034b2e5167dff8aad453",
-      "title": "Sonos adds iPhone home screen widgets to its iOS app",
-      "url": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-04T16:00:12.000Z",
-      "summary_90w": "",
-      "raw": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having to completely open the app.\nThe Recently Played widget starts playing music you've recently enjoyed with a single tap, while Sonos Favorites plays tracks at the top of your Sonos Favorites list. Both widgets will start playing in your most recently used room by default, but you can also pin a specific room in your home where you'd prefer it to play, and choose to include grouped rooms. The Presets widget triggers what's at th …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "9ddae4b85f3a3f73720123a181e841997413d81f",
-      "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
-      "url": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-04T16:00:00.000Z",
-      "summary_90w": "",
-      "raw": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level of appreciation that only seems to have grown over time. This means that any new film with him at the helm, particularly when it's the first one in close to a decade, will be saddled with sky-high expectations. Such is the burden of Ray Gunn, Bird's long-gestating passion project that's coming to Netflix. It's a slick sci-fi romp that's bursting with ideas, even if it doesn't quite live up to the director's previous work.\nRay …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
       "id": "cc221b860b0e9cb67aa5f1c34f27ae17e6254efe",
       "title": "Israel’s Eisenkot races to form government before Sunday deadline",
       "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
@@ -1118,19 +1157,6 @@
       "raw": "Yashar leader has made deals with Arab and ultra-Orthodox parties for unlikely coalition needed to unseat Netanyahu\nThe Israeli prime ministerial hopeful Gadi Eisenkot has met the president as he races to shore up political alliances before a Sunday deadline to form a coalition government.\nEisenkot, whose party Yashar was endorsed by a majority of 67 lawmakers, was tasked by the president, Isaac Herzog, with forming a governing coalition. To create a government, Eisenkot has had to make deals with Arab and Orthodox Jewish parties, an unlikely coalition united by their desire to unseat the caretaker prime minister, Benjamin Netanyahu.\n Continue reading...",
       "topics": [
         "World"
-      ]
-    },
-    {
-      "id": "e6e5063bc333dfe95f10f26fbb570e158298ac5b",
-      "title": "Jensen Huang’s testimony does not compute",
-      "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-04T15:03:43.000Z",
-      "summary_90w": "",
-      "raw": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have questions about Huang's personal affairs, his company's business dealings in China, and his political relationships in the Trump White House. And no one seems particularly satisfied by the answers.\nOn this episode of The Vergecast, Nilay and David talk through Huang's Thursday hearing - what we learned, what we didn't, and what this rema …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
       ]
     },
     {
@@ -1355,32 +1381,6 @@
       ]
     },
     {
-      "id": "8026693e283a53d7783b90e5b64464a6ea4a14b1",
-      "title": "Big Build royal commission: ex-Daniel Andrews staffer describes ‘sleazy’ lunch with CFMEU",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/big-build-cfmeu-dan-andrews-adviser-matthew-toner-sleazy-lunch-royal-commission-ntwnfb",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-04T07:59:53.000Z",
-      "summary_90w": "",
-      "raw": "Matthew Toner attended events with union boss John Setka while a senior adviser in then Victorian premier’s office between August 2021 and March 2024\n\nGet our breaking news email, free app or daily news podcast\n\nA former union adviser to ex-Victorian premier Daniel Andrews left a lunch with the CFMEU feeling he had been used to demonstrate the union’s reach within government, a royal commission has been told.\nMatthew Toner faced questioning by the royal commission into alleged corruption in Victoria’s construction sector on Friday.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "2464b1829ac9da914a784e73c5a3e7cee67d3dc9",
-      "title": "Police hunt for gunman after man shot dead at Sydney pub",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/04/sydney-pub-shooting-canley-heights-man-shot-dead-ntwnfb",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-04T07:08:07.000Z",
-      "summary_90w": "",
-      "raw": "Shooting at Canley hotel in Sydney’s south-west appears to be ‘targeted attack’, police say\n\nGet our breaking news email, free app or daily news podcast\n\nA gunman remains at large after walking into a suburban Sydney pub and shooting a man as he sat down for lunch.\nInvestigators suspect a black-clad man entered south-west Sydney’s Canley hotel about noon on Friday and shot the man in the bistro.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "8e60e901a1e6519e32c1f459df94e7a804b43bbc",
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
       "url": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
@@ -1467,84 +1467,6 @@
       "published": "2026-12-04T00:14:12.000Z",
       "summary_90w": "",
       "raw": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "7bf895e2113e865faa55dce5a0fc0bd57e1710ed",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-03T23:49:46.000Z",
-      "summary_90w": "",
-      "raw": "This latest raise comes just six months after its last mega-raise and represents more than double a bump in valuation.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "58f63f616bb04ee252de4e668bb862a0afa5dd0b",
-      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-03T22:46:02.000Z",
-      "summary_90w": "",
-      "raw": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "7b3f4e64074c14d44e54241576b4fd03f76fdd9c",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-03T22:22:38.000Z",
-      "summary_90w": "",
-      "raw": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "abda87fd795a592cb5e0dff520bb61b324eda77a",
-      "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
-      "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-03T22:10:01.000Z",
-      "summary_90w": "",
-      "raw": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "9142c71d3a1f22941c73839e2c2ce3216de67c88",
-      "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
-      "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-03T21:58:21.000Z",
-      "summary_90w": "",
-      "raw": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "3739a9c9c21075eef27602e8e319dad71445c5e9",
-      "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
-      "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-03T21:43:28.000Z",
-      "summary_90w": "",
-      "raw": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
       "topics": [
         "Technology"
       ]
@@ -1667,16 +1589,16 @@
       ]
     },
     {
-      "id": "e79e1d658c731d7a6a7279ce41b1ccbd471c96ff",
-      "title": "Tech companies issue urgent call for advanced security over AI threat",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-tech",
+      "id": "5613f07fe38a92a8667f544f6865d55a5979ec58",
+      "title": "Squishies seized as parents warned about safety fears",
+      "url": "https://www.bbc.co.uk/news/articles/c9zr5432ry3lo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
       "source_name": "BBC News",
-      "published": "2026-12-03T14:55:41.000Z",
+      "published": "2026-12-03T10:13:36.000Z",
       "summary_90w": "",
-      "raw": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
+      "raw": "The impounded toys failed to meet basic safety standards, Irish officials have said.",
       "topics": [
-        "Technology"
+        "World"
       ]
     },
     {
@@ -1758,19 +1680,6 @@
       ]
     },
     {
-      "id": "b12243be0bd4378f50739c280e275fa5cc577cc0",
-      "title": "Ebony was living her best life at an Alex Warren concert - the next minute she was gone",
-      "url": "https://www.bbc.co.uk/news/articles/c51k9pn39n0mo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-02T07:27:01.000Z",
-      "summary_90w": "",
-      "raw": "The teenager collapsed and died while at a concert with her mother after suffering a sudden cardiac arrest, just two days before her 18th birthday.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "66167f33c9f6c398c704be0e4138f5bfe9bb7d12",
       "title": "Legendary investor Warren Buffett dies",
       "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
@@ -1794,6 +1703,19 @@
       "raw": "How the Nvidia story could impact women in tech. Plus Reddit’s COO on AI and anonymity.",
       "topics": [
         "Technology"
+      ]
+    },
+    {
+      "id": "dfee34fbcdd5504e9eef02c4be859026c2ffe81a",
+      "title": "Trump given ‘magnificent’ rug with his face on it",
+      "url": "https://www.bbc.co.uk/news/videos/cm62pvkkrl56o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-01T19:43:01.000Z",
+      "summary_90w": "",
+      "raw": "Azerbaijani president Ilham Aliyev gifted US president Donald Trump the rug featuring his face, which Trump called a \"magnificent masterpiece\".",
+      "topics": [
+        "World"
       ]
     },
     {
@@ -1849,27 +1771,14 @@
       ]
     },
     {
-      "id": "d4a9675af84a0504f4ff3c8264ddc43c67997593",
-      "title": "The teenagers campaigning for a GCSE in Romanian",
-      "url": "https://www.bbc.co.uk/news/articles/cqn4ey8e0em8o?at_medium=RSS&at_campaign=rss",
+      "id": "ae3a9e45ca69a07de37c021cfd4f4ee89dc70dae",
+      "title": "Sober man's mince pie bite sparks label appeal",
+      "url": "https://www.bbc.co.uk/news/articles/ckn90j9j0prjo?at_medium=RSS&at_campaign=rss",
       "source_id": "bbc-top",
       "source_name": "BBC News",
-      "published": "2026-12-01T06:08:08.000Z",
+      "published": "2026-11-29T06:41:39.000Z",
       "summary_90w": "",
-      "raw": "It is the second most spoken foreign language in England and Wales, but there is no Romanian GCSE.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "67b30e97cb90780274bfefaa3b686c49861b5005",
-      "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
-      "url": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-11-29T00:06:11.000Z",
-      "summary_90w": "",
-      "raw": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+      "raw": "Sam Phillips says he did not realise the festive treat from Morrisons contained alcohol.",
       "topics": [
         "World"
       ]
