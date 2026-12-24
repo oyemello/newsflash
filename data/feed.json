@@ -1,16 +1,692 @@
 {
-  "version": "1798104265555",
-  "generatedAt": "2026-12-24T09:24:25.555Z",
+  "version": "1798130677060",
+  "generatedAt": "2026-12-24T16:44:37.060Z",
   "items": [
     {
+      "id": "d915091996cb2516c5bdefa4063882ed70ced3ab",
+      "title": "Sale of Meta smart glasses banned in Netherlands",
+      "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T16:40:54.000Z",
+      "summary_90w": "",
+      "raw": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "82d1d3a3f3648562e3c2aec427dfb6b6c4eae4bf",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-24T16:38:02.000Z",
+      "summary_90w": "",
+      "raw": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "6de1768fe20f5368412522c174e73b1d38e4f412",
+      "title": "Man arrested after teenager found with fatal stab wounds after crash",
+      "url": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T16:28:41.000Z",
+      "summary_90w": "",
+      "raw": "Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "221d5fba85d454538c1c0a2f2179817d8ed87ae7",
+      "title": "Why tech made us feel insane this year",
+      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-24T16:01:28.000Z",
+      "summary_90w": "",
+      "raw": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "b57960782473e2a51142ba9c86b95dc675cd3b80",
+      "title": "Smithfield Market holds Christmas Eve meat auction",
+      "url": "https://www.bbc.co.uk/news/articles/c3x22lpx1v9do?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T15:56:56.000Z",
+      "summary_90w": "",
+      "raw": "The traditional meat auction draws hundreds of people every year hoping to bag a bargain cut.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "1d21dfdbfde2c3c23689fd629f6c3555e1c606d4",
+      "title": "Why talk of US military action against Cuba is growing",
+      "url": "https://www.bbc.co.uk/news/videos/ckedd9l0edl9o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-24T15:55:15.000Z",
+      "summary_90w": "",
+      "raw": "BBC's Ione Wells explains three reasons why speculation about possible US military action against Cuba is intensifying.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "42591994c18ee3ccbd2b91254df1cb8382412df9",
+      "title": "Roblox to pay $75M to settle Texas child safety lawsuit",
+      "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-24T15:40:17.000Z",
+      "summary_90w": "",
+      "raw": "Under the terms of the settlement, Roblox must implement changes to protect children from sexual predators, inappropriate content, and other online harms.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "931b582cb4d3b61f618837c307e957dead81f912",
+      "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+      "url": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T15:31:12.000Z",
+      "summary_90w": "",
+      "raw": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "b543c165d022855851dabef30a3f7852ae3d5b0a",
+      "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+      "url": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-24T15:30:00.000Z",
+      "summary_90w": "",
+      "raw": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is a particularly feature-packed option, and now through the end of today, December 24th, it’s matching its all-time low of $119.99 ($40 off) at Amazon.\nAqara Thermostat Hub W200\n\nWhere to Buy:\n\n $159.99 $119.99 at Amazon\n\nAqara’s thermostat was one of the most impressive smart home gadgets we saw at CES 2026. In addition to heating and cooling your home, it also doubles as a smart home hub with support for Matter, Thread, and Zigbee, and features a built-in mmWave presence sensor that wakes the display as you approach. If you own a compatible Aqara video doorbell and smart lock, its four-inch touchscreen also gives you a snapshot of whoever’s at the door and makes it possible for you to let visitors in without having to pull out your phone.\nThe W200 is particularly appealing if you’re invested in Apple’s ecosystem, as it’s one of the first thermostats to support Apple’s Adaptive Temperature and Clean Energy Guidance features. The former automatically adjusts the temperature based on whether you’re home, asleep, or away, eliminating the need to create a schedule. The latter, meanwhile, makes small temperature adjustments to shift energy consumption to times when “cleaner,” potentially cheaper energy is available.\nA few more ways to save\nYou can buy the Liene Pearl N200 Pro on sale at Amazon with 50 sheets of adhesive photo paper and five cartridges for $99.99 ($20 off), which is the bundle’s best price to date. My colleague Victoria Song called the portable printer one of the best gadgets of the year, and after buying one, I can vouch for its excellent print quality. It uses dye-sublimation technology to produce vibrant 2×3-inch photos, which I prefer over Fujifilm’s pricier Instax prints. Its companion app also lets you add filters and frames, or create collages, which I often use to print multiple photos on a single sheet to save paper.\nIf you’re still looking for a last-minute gift that doesn’t require shipping, you can now gift a 12-month Calm subscription for $47.99 ($32 off). The app offers a wide range of guided meditations, breathing exercises, and relaxing soundscapes, along with more than 500 narrated bedtime stories, some of which feature celebrities like Matthew McConaughey. Each membership also grants access to exclusive music tracks, which can help your giftee focus, unwind, and sleep better.\nLego’s Plum Blossom set is on sale at Amazon, Walmart, and Target for around $23.95 ($6 off), matching its lowest price to date. The 327-piece Botanicals kit lets you build a replica of the native Chinese plant, complete with woody branches and vibrant red and magenta flowers. The finished model stands over 13.5 inches tall and comes with a blue pot, making for a colorful piece of home decor.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "acb23f855a4374dac26ebc25d6220617091e20bc",
+      "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+      "url": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T15:28:06.000Z",
+      "summary_90w": "",
+      "raw": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "17b61290fdd94fe9d7ce86dc27d2ae86779917b4",
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-24T15:23:55.000Z",
+      "summary_90w": "",
+      "raw": "One miner died but others were helped out by military divers after river flooded goldmine and exit was blocked\nOne miner died and 26 others have been rescued from a goldmine in Bolivia after spending nearly two days trapped underground because of flash floods linked to the El Niño weather phenomenon.\nThe workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "ff1d0d2ea57e6394c17b3b3faef36594665f0cd5",
+      "title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-24T15:00:00.000Z",
+      "summary_90w": "",
+      "raw": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "fc309d1e2d3fc7c03ddc6b8c59d8f90090fb2877",
+      "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T14:40:34.000Z",
+      "summary_90w": "",
+      "raw": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "46d73c7ec3408882f2adcc5a42b4a5f733a259dc",
+      "title": "US and China agree to extend trade truce by six months",
+      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-24T14:25:11.000Z",
+      "summary_90w": "",
+      "raw": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "3ad1057cf2f7baa848a14bfe71e0559d1b727eaf",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T14:22:48.000Z",
+      "summary_90w": "",
+      "raw": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "3ad1057cf2f7baa848a14bfe71e0559d1b727eaf",
+      "title": "Nasa shares image of 'Christmas Tree' star cluster on holiday eve",
+      "url": "https://www.bbc.co.uk/news/articles/cr200g58l81yo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-24T14:22:48.000Z",
+      "summary_90w": "",
+      "raw": "The stars, resembling coloured, twinkling ornaments, were detected shining through a gas and dust cloud by the Chandra Observatory.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "b6835e37c7c30f55ce22019019d75800a7943afe",
+      "title": "Russia has violated Christmas ceasefire but most parts are ‘calm’, says Zelenskyy – as it happened",
+      "url": "https://www.theguardian.com/world/live/2026/dec/24/europe-ukraine-russia-christmas-ceasefire-zelenskyy-putin-latest-news-updates",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-24T14:06:53.000Z",
+      "summary_90w": "",
+      "raw": "Ukrainian leader says there have been no missile attacks but accuses Moscow of artillery shelling and munitions dropped from drones\n\nZelenskyy calls for two-week Christmas ceasefire\n\nUkraine received the bodies of 251 slain soldiers in an exchange with Russia, according to the Ukrainian security service (SBU), while Moscow reported it brought home 22 military personnel killed in the war.\nWriting on Telegram, the SBU said “251 bodies of the fallen defenders of Ukraine were returned”.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "4d3e17ecbcd2b4482ded41326755c94de63e8717",
+      "title": "Dutch court bans sale of Meta smart glasses over personal privacy concerns",
+      "url": "https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-24T14:01:14.000Z",
+      "summary_90w": "",
+      "raw": "Campaigners hail legal victory after ruling finds the tech would prevent people from living ‘without inhibition’\nA Dutch court on Thursday ordered an immediate ban on the sale of Meta glasses in the Netherlands, saying the use of the smart glasses with built-in cameras can lead to “large-scale and structural” privacy breaches.\nMeta said it fundamentally disagreed with the findings and would appeal. Meta Ray-Ban smart glasses, which were rolled out in 2021, have swiftly grown in popularity around the world, with more than 7m of the AI-powered devices sold last year. Meta also makes smart glasses in partnership with Oakley.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "6a03546e1beae0b070dba40ebf6015c3ae59765f",
+      "title": "What might Grand Theft Auto set in Australia look like? New game Second Melbourne offers a glimpse",
+      "url": "https://www.theguardian.com/games/2026/dec/25/second-melbourne-game-3d-browser-bryce-adams-australia",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-24T14:00:27.000Z",
+      "summary_90w": "",
+      "raw": "Bryce Adams creates a beautiful virtual homage to his home city – just don’t expect missions, a story or GTA’s trademark satire\n\nGet our breaking news email, free app or daily news podcast\n\nA Melbourne developer’s Grand Theft Auto-esque game with a detailed virtual reconstruction of his home city gives a glimpse of what Rockstar could do, should the company ever decide to set a game in Australia.\nThe latest edition of the long-running Grand Theft Auto series sets the open-world game in the fictional state of Leonida, which is modelled on Florida, and its capital city, Vice City as the fictional Miami.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "7ee4dc9226d966060797d4501039eedf15b8354d",
+      "title": "When will house prices stop falling in Australia? Your burning property questions, answered",
+      "url": "https://www.theguardian.com/business/2026/dec/25/property-house-prices-australia-falling-mortgage-interest-rates-sydney-melbourne-brisbane-adelaide-perth-hobart-darwin",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-24T14:00:26.000Z",
+      "summary_90w": "",
+      "raw": "As property prices in Australia’s capital cities and elsewhere dropping, there are key questions prospective home buyers, current owners and renters alike want answered\n\nGet our breaking news email, free app or daily news podcast\n\nAustralia’s biggest property price drop in decades is set to deepen in 2027, according to forecasts, giving first home buyers hope of entering the market but providing little relief for owners and renters.\nPrices are expected to keep falling in most capital cities, before an anticipated mid-year interest rate cut from the Reserve Bank halts the downturn.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
       "id": "8a80fcb1bd9c800273effc610a4b6c50824f96ef",
-      "title": "Zelenskyy calls for two-week Christmas ceasfire between Ukraine and Russia",
+      "title": "Zelenskyy calls for two-week Christmas ceasefire as Ukraine and Russia accuse each other of violations",
       "url": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
       "source_id": "guardian-world",
       "source_name": "World news | The Guardian",
-      "published": "2026-12-24T09:18:34.000Z",
+      "published": "2026-12-24T13:52:43.000Z",
       "summary_90w": "",
-      "raw": "President proposes extension of 48-hour truces and says ‘it would be even better not to return to war’\nThe Ukrainian president, Volodymyr Zelenskyy, has called for the Christmas truce to be extended to a full two weeks, as a fragile deal to pause hostilities with Russia for 48 hours appeared to be holding.\n“We proposed that it remain uninterrupted at least from Christmas through these two weeks until Christmas according to the old calendar, which is celebrated in January. And it would be even better not to return to war after these ceasefires,” Zelenskyy said on social media on Thursday.\n Continue reading...",
+      "raw": "President proposes extension of 48-hour truces as each side says the other has carried out drone and artillery attacks\n\nThe Ukrainian president, Volodymyr Zelenskyy, has called for a series of Christmas ceasefires with Russia to be extended to a full two weeks, even as Kyiv and Moscow accused each other of breaking the initial 48-hour truce within hours of it taking effect.\nThe first of the three US-brokered ceasefires began at 11.01pm Kyiv time on Wednesday and will run until the end of 25 December.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "1c454096287dff08033c3cb9fda49edd38bb0315",
+      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "source_id": "techcrunch",
+      "source_name": "TechCrunch",
+      "published": "2026-12-24T13:45:26.000Z",
+      "summary_90w": "",
+      "raw": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "66ac60b62caad161cab5088391c577b0f6593506",
+      "title": "Ukraine and European allies call for 48-hour truce to extend into January",
+      "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T13:27:00.000Z",
+      "summary_90w": "",
+      "raw": "Kyiv, along with several nations including the UK and France, propose a current ceasefire is extended for two weeks - if not longer.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "f6ef7a89ad7c0db1074d88d3fa0986b8a14fe5cd",
+      "title": "Kremlin dismisses calls to extend 48-hour Ukraine truce",
+      "url": "https://www.bbc.co.uk/news/videos/c6800l3d0jxeo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-24T13:22:27.000Z",
+      "summary_90w": "",
+      "raw": "It follows calls by Ukrainian President Volodymyr Zelensky, backed by several European countries, for a longer ceasefire lasting until Orthodox Christmas in January.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "6b84a78daae703a32755d9ffa1a34ebb6115541b",
+      "title": "UK could see one of its warmest Christmas Days on record",
+      "url": "https://www.bbc.co.uk/weather/articles/cknvvj7e4g8jo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T13:22:02.000Z",
+      "summary_90w": "",
+      "raw": "Exceptionally mild weather could see temperature records broken in parts of the UK on Christmas Eve and Christmas Day.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "ef080b5efb9135a8a66de5937fc72a2db13feb8e",
+      "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-24T13:08:03.000Z",
+      "summary_90w": "",
+      "raw": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were being trained on. One admitted that \"we're benefitting from their content without sharing the benefits($$).\"\nA variety of Meta employees are quoted across the filing, which was analyzed by Jason Kint. One acknowledged that \"we are disintermediating websites,\" while another flagged the risk that \"[w]e drive traffic away from publishers' links.\" One employee put it bluntly: \"Value to users is in opposition to value to publishers.\"\nEntrepreneur alleges that Meta …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "a8aae0cb413cb8c80b3e752027b05aaa2466c35d",
+      "title": "Peru landslide death toll jumps as rescue efforts continue",
+      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-24T13:07:54.000Z",
+      "summary_90w": "",
+      "raw": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "cb7abed354f4bdb0f1fd56f76af0d4c744d53e41",
+      "title": "Here are 25 thoughtful digital gifts you can still pick up before Christmas",
+      "url": "https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-24T13:00:00.000Z",
+      "summary_90w": "",
+      "raw": "With a Disney Plus gift card, your giftee can stream the new season of Star Wars: Ahsoka when it premieres on January 20th. | Image: Lucasfilm\t\n\nThe window for getting gifts delivered in time for Christmas is rapidly closing, but not every present needs to be physically placed under the tree. The internet offers plenty of ways to give something thoughtful without paying a ton for expedited shipping or braving the crowds at the mall. For instance, you could surprise someone with a curated selection of wines every month, or give them the chance to learn filmmaking from an expert. Even the right streaming subscription can feel personal, as services like the Criterion Channel cater to a specific kind of movie buff with a penchant for niche, arthouse films.\nBelow, we’ve rounded up some of our favorite digital gifts for a wide range of passions and interests. We’ve included gaming subs that offer access to hundreds of titles, along with book-centric subscriptions that can help the reader in your life discover new authors. We’ve also highlighted several options for loved ones looking to try something new in the coming year, whether that’s learning Japanese, taking up painting, or meditating. Hell, you can even secretly buy many of these gifts while the rest of the family opens presents. We won’t tell.\nNintendo Switch Online subscription (annual)\nA Nintendo Switch Online membership gives Switch and Switch 2 owners access to online multiplayer and GameChat, cloud saves for compatible games, and access to classic NES, SNES, and Game Boy titles. Members also get exclusive offers and access to Nintendo Music, an app for streaming Nintendo game soundtracks.\n\nWhere to Buy:\n\n $19.99 at Amazon\n $19.99 at Best Buy\n $19.99 at Target\n\nMasterclass subscription (annual)\nA Masterclass membership provides access to classes taught by world leaders and other subject matter experts, including screenwriters, musicians, and business experts. \n\nWhere to Buy:\n\n $120 $60 at Masterclass\n\nThe Criterion Channel subscription\nA Criterion Channel subscription offers movie buffs an ad-free selection of classic and contemporary Hollywood, arthouse, and independent films from around the world. Subscribers can also explore curated thematic collections, more than 500 short films, and 5,000 bonus features ranging from filmmaker interviews and behind-the-scenes documentaries to video essays and rare archival footage.\n\nWhere to Buy:\n\n $10.99 at Criterion (monthly)\n $99.99 at Criterion (annual)\n\nHeadspace subscription\nA Headspace membership grants users access to thousands of expert-led guided meditations, cognitive behavioral therapy-based exercises, and other tools for managing stress, improving sleep and focus, and building healthier habits. Subscribers can also access Ebb, an AI chatbot that offers personalized support, or pay extra for mental health coaching.\n\nWhere to Buy:\n\n $38.99 at Headspace (three months)\n $69.99 $48.99 at Headspace (annual)\n\nKindle Plus subscription\nKindle Plus offers access to millions of ebooks alongside comics, manga, magazines, and an expanded selection of audiobooks. Subscribers can borrow up to 20 titles at a time with no due dates and even switch between reading and listening to select books. A Kindle isn’t required, either, thanks to Amazon’s free Kindle app.\n\nWhere to Buy:\n\n $65.95 at Amazon (six months)\n $131.89 at Amazon (annual)\n $263.78 at Amazon (two years)\n\nAirbnb gift card\nAirbnb gift cards start at $25 and can be put toward everything from a cozy cabin for a weekend getaway to an entire medieval castle in the European countryside. Recipients can also use them to book Airbnb Experiences, including cooking classes, guided food tours, photography workshops, and other activities led by local hosts.\n\nWhere to Buy:\n\n $25 at Amazon\n $25 at Best Buy\n $25 at Airbnb\n\nSkillshare subscription\nA Skillshare membership grants subscribers unlimited access to more than 30,000 online classes covering everything from graphic design, painting, and photography to filmmaking, music, and creative writing. Members can also download lessons for offline viewing, earn certificates, and share their projects for feedback from instructors and fellow students.\n\nWhere to Buy:\n\n $69 at Skillshare (three months)\n $99 at Skillshare (six months)\n $159 at Skillshare (annual)\n\nXbox Game Pass Ultimate subscription (three months)\nXbox Game Pass Ultimate grants subscribers access to hundreds of games, including select day-one releases, across Xbox consoles, PCs, and other supported devices. The subscription also includes EA Play, Ubisoft Plus Classics, and Fortnite Crew memberships, along with exclusive discounts, online console multiplayer, and the ability to stream games via Microsoft’s Xbox Cloud Gaming service.\n\nWhere to Buy:\n\n $68.99 at Amazon\n $68.99 at Best Buy\n $68.99 at Newegg \n\nEater Wine Club subscription\nWith a subscription to Eater’s Wine Club, your giftee will automatically receive either four or six bottles of wine carefully chosen by an Eater expert every month. Past boxes have showcased wines from all over the world. \n\nWhere to Buy:\n\n $140 at Eater (four bottles)\n $165 at Eater (six bottles)\n\nTicketmaster gift card\nA Ticketmaster gift card, available in amounts ranging from $25 to $1,000, is a versatile gift for anyone who enjoys live entertainment. Your giftee can use it to see their favorite musicians, comedians, or sports teams in person, or put it toward tickets to Broadway musicals, theater productions, festivals, and other live events.\n\nWhere to Buy:\n\n $25 at Ticketmaster\n\nBook of the Month subscription\nA Book of the Month membership is great for readers who enjoy discovering new authors and keeping up with the latest fiction. Gift memberships start at $59.99 for three books, and recipients can choose from a curated selection of five to seven new hardcovers or audiobooks each month. They can also skip a month without losing their credits.\n\nWhere to Buy:\n\n $59.99 at Book of the Month (three books)\n $99.99 at Book of the Month (six books)\n $199.99 at Book of the Month (12 books)\n\nDisney Plus gift card\nYou can buy Disney Plus gift cards in amounts ranging from $25 to $500. You can use them toward subscriptions billed directly by Disney, including Disney Plus and Hulu bundles, so you can watch everything from The Bear and Shōgun to a wide selection of Star Wars and Marvel movies and shows.\n\nWhere to Buy:\n\n $25 at Disney Store\n\nAudible Premium subscription\nAudible Premium is like Amazon’s Kindle Plus, only for audiobook lovers. It offers unlimited access to more than 150,000 audiobooks and podcasts, including Audible Originals, along with a monthly credit subscribers can redeem for an audiobook of their choice and keep even after their membership ends. Subscribers also get access to exclusive sales and discounts on additional audiobook purchases.\n\nWhere to Buy:\n\n $15 at Amazon (one month)\n $45 at Amazon (three months)\n $90 at Amazon (six months)\n\nRosetta Stone subscription (annual)\nA Rosetta Stone membership offers lessons in languages ranging from Spanish and French to Arabic and Japanese, along with speech recognition technology that provides real-time pronunciation feedback. Members can also download lessons for offline learning and practice with interactive stories.\n\nWhere to Buy:\n\n $159 at Rosetta Stone\n\nUniversal Yums subscription\nA subscription to Universal Yums is perfect for foodies or those who dream of exploring the world. Each month, your giftee will receive a box of delicious snacks from a different country — ranging from Italian Bruschetta Bites to Indian samosas — along with a booklet that includes trivia and games designed to deepen their culinary knowledge of the region. \n\nWhere to Buy:\n\n $31 at Universal Yums (one month)\n $174 at Universal Yums (six months)\n $324 at Universal Yums (annual)\n\nIpsy subscription\nAn IPSY subscription is a fun gift for those who enjoy discovering new makeup and skincare products. Original memberships start at $50 for three months and include five deluxe-size samples each month, while the pricier Extra tier offers five full-size products. Recipients can also take a beauty quiz to personalize their selections and handpick some of their monthly products.\n\nWhere to Buy:\n\n $50 at Ipsy Original (three months)\n $95 at Ipsy Original (six months)\n $170 at Ipsy Original (annual)\n\nNetflix gift card\nThe well-known streaming service’s library includes hit originals like Stranger Thing as well as films like KPop Demon Hunters, and offers individual subscriptions starting at $8.99 per month. Netflix also offers more premium tiers that allow for 4K resolution and additional users.\n\nWhere to Buy:\n\n $15 at Amazon\n $30 at Best Buy\n $25 at Netflix\n\nAll Treats Sugarwish gift box\nSugarwish lets your giftee build their own gift box, choosing from a wide selection of treats and other goodies. Options range from candy, popcorn, baked goods, and savory snacks to hot sauces, wine, cocktail mixers, spa products, and even dog treats. You can send the gift digitally, letting the recipient select their favorites and provide their own shipping address.\n\nWhere to Buy:\n\n $25 at Sugarwish\n\nCostco Gold Star Membership (annual)\nA Costco membership is a practical gift that can help your giftee save money year-round on everything from groceries and gas to TVs and laptops. Members also get access to discounted vacation packages, rental cars, and a range of other services, as well as perks like extended warranties on select electronics and free installation on some appliances.\n\nWhere to Buy:\n\n $65 at Costco\n\nNext Big Idea Club membership\nA Next Big Idea Club membership offers up to six books a year on topics ranging from psychology to business, curated with help from bestselling authors like Malcolm Gladwell and Adam Grant. All members, including those on the more affordable Express tier, also gain access to audio summaries, video courses, and opportunities to engage with authors during live Q&As.\n\nWhere to Buy:\n\n $99 $69.3 at Next Big Idea Club (Express plan, with code HOLIDAY30))\n $249 $174.3 at Next Big Idea Club (E-books plan, with code HOLIDAY30)\n $299 $209.3 at Next Big Idea Club (Hardcover plan, HOLIDAY30)\n\nSteam gift card\nIf you’re not sure what to get a PC gamer, a Steam gift card lets them choose from thousands of games, as well as DLC, in-game content, and even hardware like the Steam Deck. Steam offers digital gift cards in amounts of $5, $10, $25, $50, and $100, which you can send directly to your recipient’s email address.\n\nWhere to Buy:\n\n $5 at Steam\n\nClassPass gift card\nA ClassPass gift card can be redeemed toward a monthly membership, which grants your giftee access to thousands of gyms, fitness studios, salons, and spas. Members receive monthly credits they can use to book everything from Pilates and boxing classes to massages and facials, and can use their gift card to purchase additional credits, too.\n\nWhere to Buy:\n\n $25 at ClassPass\n $50 at ClassPass\n $100 at ClassPass\n\nTidal gift card\nA Tidal gift card is a great pick for audiophiles looking to get the most out of their headphones or speakers. Starting at $11.99 per month, the ad-free streaming service offers more than 180 million songs, with support for high-resolution lossless FLAC audio and Dolby Atmos. Aspiring DJs can also mix tracks using compatible DJ software for $19.99 per month.\n\nWhere to Buy:\n\n $20 at Walmart\n $20 at Tidal\n $20 at Newegg\n\nAllTrails subscription (annual)\nAn AllTrails subscription is a great gift for anyone who enjoys exploring the great outdoors. The Plus membership lets your giftee download trail maps for offline use, receive alerts if they head off course, and check trail conditions before heading out. The pricier Peak subscription, meanwhile, adds tools for creating custom routes, planning trips, and using advanced map layers.\n\nWhere to Buy:\n\n $35.99 at All Trails (Plus)\n $79.99 at All Trails (Peak)\n\nCrunchyroll subscription (monthly)\nCrunchyroll is like Netflix for anime, giving anime-obsessed fans access to the latest shows and movies shortly after they air in Japan, plus thousands of classics. A paid membership also grants ad-free viewing, early access to episodes, exclusive discounts, and more.\n\nWhere to Buy:\n\n $9.99 at Crunchyroll (Fan)\n $13.99 at Crunchyroll (Mega Fan)\n $17.99 at Crunchyroll (Fan)",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "7495a0de37f475a7dbd79473d2aaaac4b0ecd3f2",
+      "title": "Barry to remain with England as Ipswich move off",
+      "url": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T12:59:24.000Z",
+      "summary_90w": "",
+      "raw": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "c585becafe0e8bcc83a4dea0a4b6bd933ac5c422",
+      "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T12:52:12.000Z",
+      "summary_90w": "",
+      "raw": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "6a30f94fa2b888d36da8afc9a8b039b7973f2ea3",
+      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-24T12:46:02.000Z",
+      "summary_90w": "",
+      "raw": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "b1f7504df537a9fc6a7c714b5b073b199adf447f",
+      "title": "Prominent Zimbabwean anti-sanctions activist shot dead in South Africa",
+      "url": "https://www.bbc.co.uk/news/articles/cw0779pndgngo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-24T12:35:23.000Z",
+      "summary_90w": "",
+      "raw": "The 40-year-old campaigned against sanctions though he was more critical of Zimbabwe's president of late.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "ee648ce0942bf243fd2296d0a804ed2e52eb19e6",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-24T12:34:55.000Z",
+      "summary_90w": "",
+      "raw": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras.\nIn addition to immediately stopping sales of the glasses in the Netherlands, Meta has also been ordered to stop processing recordings of Dutch residents or using them to train AI models. The company has until January 18th to comply, beyond which it faces potential penalties of €100,00 (about $107,000) per day, up to a maximum of €10 million. The penalties apply t …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "c0c07ac7686bc5c43df62b1e5b6e93fe1e5ad545",
+      "title": "Medal thieves are scum of the earth, MP Carns says",
+      "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T12:32:28.000Z",
+      "summary_90w": "",
+      "raw": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "92acdd42c6045f86414147087f12ef8304a27063",
+      "title": "'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-24T12:22:55.000Z",
+      "summary_90w": "",
+      "raw": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "92acdd42c6045f86414147087f12ef8304a27063",
+      "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+      "url": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T12:22:55.000Z",
+      "summary_90w": "",
+      "raw": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "aae5ec67a0a6cc102c371e9b235e5e366013668e",
+      "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+      "url": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T12:08:05.000Z",
+      "summary_90w": "",
+      "raw": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "ec3aab4dd015bcdef7beea4ab318589566d73246",
+      "title": "The night sky is not your server farm",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-24T12:00:00.000Z",
+      "summary_90w": "",
+      "raw": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having recently received approval from the Federal Communications Commission to launch up to 1 million data center satellites into a sun-synchronous low Earth orbit as part of its Starmind program.\nThe FCC seems to have fully drunk the orbital data center Kool-Aid, promising that the plan will \"bring the human race closer to a Kardashev II civilizati …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "f2c77c35c20b361db6cca4056e382fd609465836",
+      "title": "Lemmings don’t jump off cliffs, but could toxic air be driving them out from under the snow?",
+      "url": "https://www.theguardian.com/world/2026/dec/24/lemmings-cliffs-could-air-be-driving-them-out-snow",
+      "source_id": "guardian-world",
+      "source_name": "World news | The Guardian",
+      "published": "2026-12-24T11:45:47.000Z",
+      "summary_90w": "",
+      "raw": "Scientists in Norway fit camera traps with CO2 sensors to find out why the rodents sometimes abandon their winter tunnels en masse\nLemmings are notorious for supposedly throwing themselves off cliffs. But although that phenomenon is a myth, scientists have documented a similarly puzzling behaviour: large numbers of lemmings suddenly emerging from their sheltered tunnels in the Arctic snow, exposing themselves to freezing temperatures, hungry predators and possible starvation.\nProf Rolf Anker Ims at the Arctic University of Norway in Tromsø said: “Nobody has been able to estimate the actual number of lemmings, or the proportion of the population that are involved in this behaviour.” But its association with population crashes suggests that a substantial proportion may be involved.\n Continue reading...",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "60d3a98261ade6db012e1ccb152f88c056a13eb4",
+      "title": "'I feel like an alien' says Zoella as she returns to YouTube",
+      "url": "https://www.bbc.co.uk/news/articles/cmvgg59z9x9wo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T11:35:53.000Z",
+      "summary_90w": "",
+      "raw": "Zoe Sugg suddenly stopped posting in 2025 and acknowledged her millions of fans will \"have questions\".",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "32fc7d70982ec42fe8c46d8d0853b5e1eb9f41f1",
+      "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T11:30:18.000Z",
+      "summary_90w": "",
+      "raw": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched deadly attacks.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "7cde4d9b86b6243e7e248aa8b31810366c302514",
+      "title": "Australian mainland set for first white Christmas in 20 years",
+      "url": "https://www.bbc.co.uk/news/articles/cq399ndx0wwzo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T11:29:05.000Z",
+      "summary_90w": "",
+      "raw": "Summer flurries in parts of New South Wales raise the prospect of a rare snowy Christmas.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "cf46db0ee3d6fa351ee71ef2c6da06ecdcdf6384",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-24T11:27:03.000Z",
+      "summary_90w": "",
+      "raw": "The Xtra Muse and the DJI Osmo Pocket 3. | Photo by Sean Hollister / The Verge\t\n\nThe FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The companies, and other retailers, have 60 days to comply.\nXtra and the other companies on the list produce cameras and drones that are, shall we say, uncannily similar to DJI's. They popped up after DJI was banned from the US market in late 2025, and appear to be a way to circumvent the restrictions on importing and selling DJI products.\nThe FCC launched an investigation into eight of the companies in July, first proposing $25 …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "db990cb9e30963375dee9809084fe49c13dfb995",
+      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
+      "url": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T11:13:06.000Z",
+      "summary_90w": "",
+      "raw": "A suicide bomber detonated his explosive vest among mourners at a funeral of a local resident in northwestern Pakistan, in one of the deadliest attacks in the country in recent years, officials said.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "59aa7564c36372f1ac8d9133a9bd5e3d3f30775d",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source_id": "verge-tech",
+      "source_name": "The Verge",
+      "published": "2026-12-24T10:50:37.000Z",
+      "summary_90w": "",
+      "raw": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" OpenAI now blames some of that behavior on unapproved modifications to the testing environment made by an employee.\n\"While the employee had legitimate access to the research environment,\" OpenAI said in an update to the initial alignment report, \"they deliberately modified the software used to run the experiment to remove security and safety monitor …\nRead the full story at The Verge.",
+      "topics": [
+        "Technology"
+      ]
+    },
+    {
+      "id": "04d4fdc4cd8fc2958ebb46ff616f36c7a07c9417",
+      "title": "Chris Mason: How a chart about disposable income helps explain politics now",
+      "url": "https://www.bbc.co.uk/news/articles/crz66w6djndjo?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-top",
+      "source_name": "BBC News",
+      "published": "2026-12-24T10:01:04.000Z",
+      "summary_90w": "",
+      "raw": "A chart from the Institute for Fiscal Studies (IFS) depicting disposable income over the past seven decades has lessons for politics in the coming years.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "0da3818c0a13d27b0cb62861475c0d8995997083",
+      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T10:01:00.000Z",
+      "summary_90w": "",
+      "raw": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers in space could make the situation much worse.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "dc3faf22f52419910da2dbfa3560651f58605f38",
+      "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T10:00:00.000Z",
+      "summary_90w": "",
+      "raw": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "f55a0a324b5bfb303602e0a478717779da0e538e",
+      "title": "Listen to NPR's favorite student podcasts from fourth graders",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6068633/student-podcast-challenge-fourth-grade-winners-2026",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T10:00:00.000Z",
+      "summary_90w": "",
+      "raw": "For the third straight year, we invited 9- and 10-year-olds to be a part of the Student Podcast Challenge. Here are our 2026 winners and honorable mentions.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "0df5b7be1361cfada1f886b21a3bf8dda5f3c23a",
+      "title": "Remembering Frankie Valli, the falsetto-voiced frontman of The Four Seasons",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6088794/remembering-frankie-valli-the-falsetto-voiced-frontman-of-the-four-seasons",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T10:00:00.000Z",
+      "summary_90w": "",
+      "raw": "Valli, who died Dec. 20, had dozens of top 40 hits in the 1960s and '70s, including \"Sherry\" and \"Big Girls Don't Cry.\" His life inspired the Broadway hit  Jersey Boys. Originally broadcast in 2007.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "391fab39491d3d8bf90fcc05c2c2922b059e4418",
+      "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+      "url": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T10:00:00.000Z",
+      "summary_90w": "",
+      "raw": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "89072753c089739eae31cd609219fb459eef1089",
+      "title": "Morning news brief",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6081711/morning-news-brief",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T09:48:13.000Z",
+      "summary_90w": "",
+      "raw": "Severe weather disrupts holiday travel across parts of the country, how Americans' 2026 spending compares to previous years, Ukraine marks Christmas Eve with brief ceasefire with Russia.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
+      "id": "c1ccadc60b0c37b9e5ec0c56083011ab731ea530",
+      "title": "Reports reveal how Anthropic could be vulnerable to internal agents gone rogue",
+      "url": "https://www.npr.org/2026/12/24/nx-s1-6090381/reports-reveal-how-anthropic-could-be-vulnerable-to-internal-agents-gone-rogue",
+      "source_id": "npr-top",
+      "source_name": "NPR Topics: News",
+      "published": "2026-12-24T09:47:59.000Z",
+      "summary_90w": "",
+      "raw": "Independent researchers find that internal AI agents at Anthropic may already be able to subvert human oversight and models sometimes to go great lengths to cover up lying.",
       "topics": [
         "World"
       ]
@@ -29,14 +705,14 @@
       ]
     },
     {
-      "id": "f31190d9f704eb3aec6c8e0c140c1a2b8023823a",
-      "title": "The Papers:  'A fistful of memories and 'Have more babies'",
-      "url": "https://www.bbc.co.uk/news/articles/cm1jjr0825w9o?at_medium=RSS&at_campaign=rss",
+      "id": "482617eeca810a3c4d5ad9dc301125f84d37e322",
+      "title": "Scammers target mum of six-year-old with childhood dementia by fundraising in her name",
+      "url": "https://www.bbc.co.uk/news/articles/cm200pv5kye5o?at_medium=RSS&at_campaign=rss",
       "source_id": "bbc-top",
       "source_name": "BBC News",
-      "published": "2026-12-24T08:57:45.000Z",
+      "published": "2026-12-24T09:11:00.000Z",
       "summary_90w": "",
-      "raw": "A majority of papers lead with tributes to Clint Eastwood, the legendary actor and director, who has died aged 96.",
+      "raw": "Tate McDaid has Sanfilippo syndrome, and his story appeared online in an unauthorised fundraiser.",
       "topics": [
         "World"
       ]
@@ -55,42 +731,16 @@
       ]
     },
     {
-      "id": "9173797059f27ec7033c3e684f64921da7e4bf9e",
-      "title": "Two-day Christmas ceasefire between Ukraine and Russia in force after heavy bombardment",
-      "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-24T08:44:03.000Z",
-      "summary_90w": "",
-      "raw": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "ec2f99811015efc87bac60b5ccb481948eb0a415",
       "title": "Diesel falls below $5 a gallon for the first time in months",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
+      "source_id": "npr-business",
+      "source_name": "NPR Topics: Business",
       "published": "2026-12-24T08:43:50.000Z",
       "summary_90w": "",
       "raw": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
       "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "c0c07ac7686bc5c43df62b1e5b6e93fe1e5ad545",
-      "title": "Medal thieves are scum of the earth, MP Carns says",
-      "url": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-24T08:41:20.000Z",
-      "summary_90w": "",
-      "raw": "Ex-armed forces minister Al Carns hopes a £50,000 reward will make the thieves \"rat each other out\".",
-      "topics": [
-        "World"
+        "Business"
       ]
     },
     {
@@ -101,7 +751,7 @@
       "source_name": "World news | The Guardian",
       "published": "2026-12-24T07:55:50.000Z",
       "summary_90w": "",
-      "raw": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn \n\nBusiness live – latest updates\n\nImperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn.\nThe FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier offers as part of an escalating takeover campaign from the two companies.\n Continue reading...",
+      "raw": "US group Altria and Japan Tobacco submit joint proposal that values FTSE 100 firm at £30.2bn\n\nLook through the boardroom fug: Imperial Brands has capitulated too cheaply\n\nBusiness live – latest updates\n\nImperial Brands has said it is likely to recommend the fifth takeover offer from its rivals Altria and Japan Tobacco, in a deal that values the cigarette maker at £30.2bn.\nThe FTSE 100 group, which owns Davidoff cigarettes and Blu vapes, had already rebuffed four earlier offers as part of an escalating takeover campaign from the two companies.\n Continue reading...",
       "topics": [
         "World"
       ]
@@ -134,15 +784,15 @@
     },
     {
       "id": "b01d64456f7e98b25022933924840347b6baec14",
-      "title": "U.S. and China agree to extend their trade truce for 6 months until July",
+      "title": "U.S. and China agree to extend their trade truce for 6 months",
       "url": "https://www.npr.org/2026/12/24/nx-s1-6091110/u-s-china-extend-trade-truce",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
+      "source_id": "npr-business",
+      "source_name": "NPR Topics: Business",
       "published": "2026-12-24T06:33:05.000Z",
       "summary_90w": "",
       "raw": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
       "topics": [
-        "World"
+        "Business"
       ]
     },
     {
@@ -185,19 +835,6 @@
       ]
     },
     {
-      "id": "4d8aba9154c3227adf7b771da57167bfe8c9c6fd",
-      "title": "Denmark’s ‘aggressive’ green targets not holding back economy, says minister",
-      "url": "https://www.theguardian.com/world/2026/dec/24/denmark-aggressive-green-targets-economy-minister-lars-aagaard",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-24T06:00:54.000Z",
-      "summary_90w": "",
-      "raw": "Lars Aagaard says fears about climate goals proven wrong amid near-record employment, growth and low public debt\nThe pursuit of the world’s “most aggressive” national climate target is not holding back Denmark’s economy, according to the country’s growth minister.\nLars Aagaard, the former climate minister who helped devise a world-first levy on livestock emissions, said “it would be quite hard for anyone in Europe to make the case that the Danish economy is not strong” despite the mounting pressure the country has put on polluters.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "f0dd5e2e15b750ef2a2b97bb271c0be8620ee165",
       "title": "One in four Church of England senior bishop posts vacant at Christmas",
       "url": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss",
@@ -206,58 +843,6 @@
       "published": "2026-12-24T06:00:04.000Z",
       "summary_90w": "",
       "raw": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "2c5a44554c49c3efaf5ad2c2823f81a5555a9205",
-      "title": "Covid cases surge in lead up to Christmas as new variant spreads in Australia",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/covid-christmas-new-variant-pj21-australia-ntwnfb",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-24T05:32:10.000Z",
-      "summary_90w": "",
-      "raw": "Rise in Covid-19 notifications in November is likely due to lower population immunity and the new PJ.2.1 variant, authorities say\n\nGet our breaking news email, free app or daily news podcast\n\nThousands of Australians have contracted Covid-19 in the lead-up to Christmas, with a new variant of the virus believed to be fuelling a spike in some states.\nThe number of coronavirus cases across the country surged by 51% in November, a December report released by the Australian Centre for Disease Control has found.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "78de70c30b4f11eb3ea2d5224d677289a9baffab",
-      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorised drone use",
-      "url": "https://www.theguardian.com/science/2026/dec/23/spacex-starlink-ukraine-drone-use",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-24T05:02:56.000Z",
-      "summary_90w": "",
-      "raw": "At issue is the distinction between Starlink, a commercial internet service, and Starshield, a military service\nSpaceX said it imposed speed ⁠limits on Ukraine’s access to Starlink ⁠satellite internet in October over suspected unauthorised drone use.\nThe restrictions had sparked a dispute involving the Ukrainian president, ‌Volodymyr Zelenskyy, the White ‌House and Elon Musk over who ordered the slowdown.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "76c7b4a24374254f014d5478121b6bcf991bd8e7",
-      "title": "Snow dusts Australia’s alpine peaks the day before a ‘cold, wet and windy’ Christmas Day",
-      "url": "https://www.theguardian.com/australia-news/2026/dec/24/australia-christmas-day-weather-forecast-sydney-storms-tasmania-bushfire",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-24T04:56:33.000Z",
-      "summary_90w": "",
-      "raw": "Bureau of Meteorology issues warning for hazardous surf conditions along NSW coast as cool change eases bushfire conditions in south-eastern states\n\nGet our breaking news email, free app or daily news podcast\n\nChristmas Eve started with an unseasonal dusting of snow on Australia’s alpine peaks but brought warnings of a “cold, wet and windy” Christmas Day and potential flooding on parts of the east coast.\nA low pressure system was building off the New South Wales coast on Thursday and the Bureau of Meteorology said many parts of coastal NSW and eastern Victoria could see between 50mm and 150mm or more of rain from Thursday until Saturday night.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "46d73c7ec3408882f2adcc5a42b4a5f733a259dc",
-      "title": "US and China agree to extend trade truce by six months",
-      "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-24T04:50:47.000Z",
-      "summary_90w": "",
-      "raw": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
       "topics": [
         "World"
       ]
@@ -277,19 +862,6 @@
     },
     {
       "id": "71de4d8021d9083a8eb17c0f3b35c0857a044198",
-      "title": "Singapore bus driver 'looking for aliens' shot by police after dramatic expressway chase",
-      "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-24T04:06:39.000Z",
-      "summary_90w": "",
-      "raw": "Police say 45 vehicles were damaged and 21 people were treated for non-life threatening injuries.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "71de4d8021d9083a8eb17c0f3b35c0857a044198",
       "title": "Singapore bus driver shot dead by police after dramatic expressway chase",
       "url": "https://www.bbc.co.uk/news/articles/ckq66lg6p7e0o?at_medium=RSS&at_campaign=rss",
       "source_id": "bbc-world",
@@ -302,23 +874,10 @@
       ]
     },
     {
-      "id": "a8aae0cb413cb8c80b3e752027b05aaa2466c35d",
-      "title": "Peru landslide death toll jumps as rescue efforts continue",
-      "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-24T03:38:18.000Z",
-      "summary_90w": "",
-      "raw": "Heavy rains caused a landslide that destroyed homes, wiped out part of a highway and buried vehicles under mud and rock.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "fc78e581641511a931ae5810b17baa3c91a56c3f",
       "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
       "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
+      "source_id": "bbc-world",
       "source_name": "BBC News",
       "published": "2026-12-24T03:20:17.000Z",
       "summary_90w": "",
@@ -341,40 +900,27 @@
       ]
     },
     {
+      "id": "3ade23c00ddc6ad1fc5f918be337507eee70210d",
+      "title": "Watch: Santa's many faces and festivities around the world",
+      "url": "https://www.bbc.co.uk/news/videos/ck0jj8g2wd86o?at_medium=RSS&at_campaign=rss",
+      "source_id": "bbc-world",
+      "source_name": "BBC News",
+      "published": "2026-12-24T02:57:57.000Z",
+      "summary_90w": "",
+      "raw": "Skiing in Maine, surfing in Florida, swimming in Rio – Santas take on the festive season right across the world, reaching communities in their own special way.",
+      "topics": [
+        "World"
+      ]
+    },
+    {
       "id": "e0c535124b0b505c7af7fdfaaa89e0caf7858f45",
-      "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
+      "title": "In Pictures: Final and biggest supermoon of 2026 brightens night sky around the world",
       "url": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
       "source_id": "bbc-top",
       "source_name": "BBC News",
       "published": "2026-12-24T02:24:17.000Z",
       "summary_90w": "",
       "raw": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "45d6c4b0f9a64cf543da1881884d17168c3b9eb0",
-      "title": "Farage taxes not being investigated by HMRC, Reform UK says",
-      "url": "https://www.bbc.co.uk/news/articles/cm1ddpgq4vn1o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-24T01:50:32.000Z",
-      "summary_90w": "",
-      "raw": "The clarification comes after Nigel Farage tells an interviewer tax authorities are \"all over\" him.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "36e1d42fb9e750a7b0adb6fb06fe9f9a6752525a",
-      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-      "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-24T01:46:12.000Z",
-      "summary_90w": "",
-      "raw": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
       "topics": [
         "World"
       ]
@@ -406,19 +952,6 @@
       ]
     },
     {
-      "id": "c585becafe0e8bcc83a4dea0a4b6bd933ac5c422",
-      "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
-      "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-23T23:54:02.000Z",
-      "summary_90w": "",
-      "raw": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "5119aeb50821af64337edd3750ba9d5551be73b9",
       "title": "AI agents planned their 'wedding' — can we call them conscious?",
       "url": "https://www.npr.org/2026/12/23/nx-s1-6087844/ai-agents-planned-their-wedding-can-we-call-them-conscious",
@@ -435,37 +968,11 @@
       "id": "7e597994c8bc80150f4a9a7f802b0369b3b64ea8",
       "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
       "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
+      "source_id": "bbc-world",
       "source_name": "BBC News",
       "published": "2026-12-23T23:00:52.000Z",
       "summary_90w": "",
       "raw": "Japan has its version of Christmas - with lights, cake and, often, a date",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "6a30f94fa2b888d36da8afc9a8b039b7973f2ea3",
-      "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-      "url": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-23T23:00:48.000Z",
-      "summary_90w": "",
-      "raw": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "83cbe6a685dc095b58a12f95fb57e2f34e1e09a8",
-      "title": "The complicated politics of Clint Eastwood",
-      "url": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-23T22:56:45.000Z",
-      "summary_90w": "",
-      "raw": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
       "topics": [
         "World"
       ]
@@ -575,23 +1082,10 @@
       ]
     },
     {
-      "id": "f7858d30593c9dfa12cb236182fba946fd1abf52",
-      "title": "BBC appeals to UN against Iran after being called 'military target'",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yy3yleev6o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-23T20:17:22.000Z",
-      "summary_90w": "",
-      "raw": "The broadcaster says journalists working for its Persian service and their families face escalating threats.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "e77713ca8bc1b6c77d519f20d96170f6bfac36a2",
       "title": "'Mass urinal': The backpacker Christmas parties leaving Sydney beaches with a trashy hangover",
       "url": "https://www.bbc.co.uk/news/articles/cmx22ln4xq17o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
+      "source_id": "bbc-world",
       "source_name": "BBC News",
       "published": "2026-12-23T19:55:03.000Z",
       "summary_90w": "",
@@ -666,32 +1160,6 @@
       ]
     },
     {
-      "id": "90015a53e8e888b33e22a4a05c4f381770e7a4a8",
-      "title": "Russian attacks on Ukraine kill at least 19 people before Christmas truce",
-      "url": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-23T17:21:09.000Z",
-      "summary_90w": "",
-      "raw": "Missile and drone strikes launched hours before Moscow and Kyiv scheduled to begin first of three holiday ceasefires\nRussia pounded Ukraine with missiles and drones overnight and into Wednesday afternoon, plunging Kyiv into darkness and killing at least 19 people across the country hours before a Christmas truce was scheduled to take effect.\nThe assault on the Ukrainian capital, one of the heaviest in recent weeks, began with a wave of jet-powered drones and was followed by several barrages of ballistic missiles.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "48351167465086e45b668122f83f912d898d55d2",
-      "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-23T17:19:49.000Z",
-      "summary_90w": "",
-      "raw": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "cb8529f90c9aa61af25566ca8d1627dc4f8a2802",
       "title": "China reportedly considering rare earth export ban after US curbs on AI chips",
       "url": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
@@ -731,19 +1199,6 @@
       ]
     },
     {
-      "id": "a3a5e952ff3013f320051d4710456213bc6a421e",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-23T16:46:55.000Z",
-      "summary_90w": "",
-      "raw": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil over when you're distracted with other tasks in the kitchen and not keeping a close eye on it.\nInstead of monitoring the temperature of a pot, or using a camera and AI to peek inside it, the cooktop's boil sensor detects \"changes in vibration as water approaches boiling and automatically lowers the heat\" in response. It could be a useful feature d …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
       "id": "c5dd11cfe3088a4f584f80cb7d8414284942cb22",
       "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
@@ -770,32 +1225,6 @@
       ]
     },
     {
-      "id": "57dfb3160acb1eca6b8cc2f745020c295c1ff1c9",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-23T16:07:21.000Z",
-      "summary_90w": "",
-      "raw": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing evidence that it broke rules or cheated more than 40 percent of the time in some evaluations, as reported earlier by Reuters and the BBC.\nMETR's assessments took place between late September and early December, during which the researchers had employee-like access to Anthropic's systems. The organization analyzed a swath of internal data - includi …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "38d0fe30b21862aaeb0703c0878589a6fcee26b5",
-      "title": "Man jailed after abuse victim signalled stranger",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkk7lg03e4o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-23T16:06:58.000Z",
-      "summary_90w": "",
-      "raw": "Georgiev controlled the woman's life, even telling her how much shampoo to use, a court was told.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "9acd6ed2620fd241e9852fe62e46998240f0d56c",
       "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
       "url": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
@@ -806,19 +1235,6 @@
       "raw": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
       "topics": [
         "World"
-      ]
-    },
-    {
-      "id": "789937a12545036bd35fbe5dd6db603591eb1888",
-      "title": "2026, shipped",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-23T16:00:00.000Z",
-      "summary_90w": "",
-      "raw": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro.\nI joined The Verge in October 2025, which makes 2026 my first full year here. I celebrated my first Vergiversary, shipped some things I’ve been excited about for a long time, and navigated more change than I could have reasonably anticipated when I took this job.\nThe strange thing is that I’ve found myself more comfortable wading through uncertainty than I have been at other points in my career. I credit that in large part to the brilliant and resilient team I get to work with, and to my ever-growing conviction that great journalism is existentially important.\nThere were plenty of stressful days this year, but I’m also in the middle of potty training a toddler, and nothing recalibrates your sense of crisis quite like that.\nAnd boy, what a year to work in media.\nIn June, Penske Media Corporation announced its acquisition of The Verge and several of our sibling brands from Vox Media.\nIf you’ve ever been through an acquisition, you probably have some appreciation for the sheer amount of work involved in untangling two companies. A good chunk of our work this year went toward making sure you could continue to sign in, access your subscription, and read The Verge without having to think about any of it.\nMeanwhile, the internet kept changing underneath us. Between Google Zero and the proliferation of AI, we’ve been reckoning with some pretty fundamental questions about how people discover, consume, and value journalism, including our own.\nAs a team responsible for shaping how you experience The Verge, we’ve spent a lot of time this year thinking about what it means to build for a web that looks increasingly different from the one we knew even a year ago. What makes someone choose to come directly to The Verge? And, perhaps more interestingly, what makes them come back tomorrow? More on that in a minute.\nWhat we shipped\nDespite everything going on behind the scenes, we got quite a bit out the door this year. A few highlights:\nA redesigned homepage. For those of you who check The Verge several times a day, a feed of everything we’ve published. For those of you who need highlights, a curated place to catch up on what you missed.\nDark mode. Finally. After years of impassioned requests, we dedicated a week to getting this one done and dusted.\nGift articles. Subscribers can now share up to five paywalled articles each month with anyone they’d like.\nComment notifications. That little bell in the navigation makes it easier to pick up a conversation where you left off when someone replies to or recommends your comment.\nCustom badges. Those little red labels you’ve been seeing across the site started as an experiment. Turns out, our editors really like having another way to tell you why something is worth your attention. Expect us to play around with these some more next year.\nAudio narration. A little player at the top of articles for when you want or need to listen to The Verge and you’re all caught up on our podcasts.\nMore ways to subscribe. We introduced an education discount, experimented with special offers, and made it easier to upgrade your subscription.\nWe also built some pretty cool things for the people who make The Verge. One of my favorites was a Slackbot that lets our writers publish Quick Posts directly from Slack. It started as a rad little experiment and became an even quicker way to Quick Post.\nWe also worked with our partners at WordPress VIP to test and help shape real-time collaboration in WordPress. As of this fall, our staffers can work in the same article at the same time.\nAnd then there’s the thing we’ve been working on that I suspect quite a few of you are eager to hear about: We are building a Verge app for iPhone and Android. It’s currently in the hands of our staff for testing. It’ll be in yours in 2027.\nWhat I learned from you\nOne of the best parts of my job this year was getting to talk to dozens of you through our user research program.\nI walk away from these conversations excited about my job. You have strong opinions, incredibly thoughtful feedback, and some genuinely impressive systems for keeping up with everything you care about on the internet.\nI go into these interviews wanting to understand how you use The Verge. What you read, how you get here, what frustrates you, and what you wish we did differently.\nWhat I’ve been thinking about most, though, is how often you talk about people. One of you told me that the people are the ultimate product. Several of you described listening to The Vergecast as hanging out with friends. The banter keeps you company on your commute, on a hike, or while you’re cleaning the kitchen. Longtime readers talked about growing up alongside The Verge.\nAnd you talked about each other. Some of you head straight to the comments because you know someone will have considered an angle you hadn’t. You love it when a writer jumps into the conversation to defend a point on a particularly bad take.\nYou were also pretty candid about what isn’t working. Some of you avoid the comments altogether because there’s a little too much elbow-throwing and nitpicking for your liking. A few of you told me that badges can make the conversation feel clubby. Others of you have gone to considerable lengths to build your own RSS setups because you want a calmer experience than the one most social platforms offer.\nI’ve been thinking a lot about how we make room for all of you.\nWhat we’re taking into 2027\nThere’s something funny about spending a year watching the technology that powers the internet change at an almost incomprehensible pace, only to have so many conversations about how much you like hanging out with other people. It’s also been a helpful reminder as we figure out what comes next for The Verge.\nThere’s a lot about the future of the web that we have very little control over. We have considerably more say in what it feels like to spend time here.\nWhich brings me back to the app.\nOf course, we want to build a great place to read The Verge. It should be easy to get to the stories you care about, catch up on what you missed, and settle in with a long read. It should feel good in your hands. My bigger hope is that it becomes a place where you find your people.\n“Community” is one of those words that gets used so much it starts to lose its meaning, so let me be a little more specific about what I mean: I want you to be able to hear the people who make The Verge think out loud. To recognize a regular in the comments whose opinion you’ve come to appreciate. To stumble into a conversation that changes your mind about something. To feel comfortable adding your own two cents without having to brace for a fight. And sometimes, to just hang out and read what everyone else has to say.\nWe’re still figuring out what that looks like. I expect we’ll get some things wrong, change our minds about others, and learn quite a bit once you get your hands on it. Which is where you come in.\nI’ll be talking to more of you in 2027. If you’ve already signed up for our research program and an invitation from me lands in your inbox, I hope you’ll take me up on it. If you haven’t, come join us. You can also reach us anytime at product@theverge.com.\nThanks for reading, for the feedback (all of it), and for sticking with us through a fairly wild year. As always, come find me in the comments.",
-      "topics": [
-        "Technology"
       ]
     },
     {
@@ -848,71 +1264,6 @@
       ]
     },
     {
-      "id": "81b36459bac153bc5c2c372255e8643a10ec6886",
-      "title": "Pikmin 4 is one of Nintendo’s best Switch games, and it’s $20 off",
-      "url": "https://www.theverge.com/gadgets/1061429/pikmin-4-nintendo-switch-2-airpods-pro-3-deal-sale",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-23T15:15:42.000Z",
-      "summary_90w": "",
-      "raw": "Nintendo franchises like Zelda, Mario, Donkey Kong, and Metroid get plenty of well-deserved praise, but they’re not the only ones worth checking out. To this day, Pikmin 4 stands out as one of the best Nintendo Switch games, and the digital version has returned to an all-time low of $39.99 ($20 off) at Walmart. The latest in the long-running strategy series, which requires you to recruit plant-like creatures to take on foes and rebuild your spacecraft, is the best yet.\nPikmin 4\n\nWhere to Buy:\n\n $59.99 $39.88 at Walmart (digital)\n\nThere’s more to Pikmin than meets the eye. The excellent title, which initially launched in 2023, has you operating on a daily cycle as you shepherd groups of sprouted creatures through various stages and complete elemental challenges that correspond to each Pikmin’s color (blue for water, red for fire, etc.). You eventually build an army capable of taking down beasts, altering the environment for easier traversal, and lifting large objects, but you start small. It’s a lot of fun if you’re a fan of isometric strategy games that reward being tactical. Like other first-party Nintendo titles, it’s also easy enough for young kids to get into — or at least enjoy watching.\nIf you own Nintendo’s latest console, there’s also a more recent Nintendo Switch 2 Edition of Pikmin 4 with extra gameplay modes and increased visual fidelity. The newer version typically costs $69.99, but upgrading to the Switch 2 Edition costs only $10 more, meaning you’ll still save $20 on the enhanced edition with today’s deal.\nRead our original Pikmin 4 review.\nOther Verge-approved deals\nWe’ve flagged the AirPods Pro 3 several times in the past month because of their sale price, which dropped to an all-time low of $149 at Amazon and Walmart during Black Friday and has since returned several times. However, Apple’s top-tier noise-canceling earbuds still offer some of the best sound quality and noise cancellation around, especially at this price, and we don’t expect the current deal to stick around much longer. Read our review.\nThe time for adding ornaments to your Christmas tree is nearly up, but if you want one more, Hallmark’s PlayStation Keepsake is down to a new low of $17.92 (about $11 off) at Amazon when you clip the on-page coupon. Even though it could get by on looks alone, the battery-operated ornament can also play the PlayStation’s signature boot-up sound when you press the “power” button on the top, instantly transporting you back to the glory days of ‘95. Read our nostalgic hands-on.\nNow through December 31st, Woot is offering discounts on a range of Pokémon-themed instant cameras and film. For example, you can grab the Polaroid Now Gen 3 with its Poké Ball-inspired design for $89.99 ($50 off) or the Go Gen 3 Mini, which has a Sylveon-inspired look, for $69.99 ($30 off). An eight-pack of Color I-Type film for the Now and other Polaroid cameras is also available for $16.99 ($6 off) and features various Pokémon on the frame. Lastly, a 16-pack of Go Color Film — which works exclusivey with Polaroid’s Go lineup — is down to $19.99 ($5 off).",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "2c158ff704a845d55a5e5cea3389cddeb5b64746",
-      "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-23T15:15:40.000Z",
-      "summary_90w": "",
-      "raw": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit further scrutiny.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "5998c93a595b856ce1c0f72bd7f67cecef6dea3f",
-      "title": "Claude is refusing to do a ton of math now",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-23T15:13:22.000Z",
-      "summary_90w": "",
-      "raw": "On Monday, Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two of the most intelligent and capable AI models it has ever made publicly available. So capable, apparently, that the company felt compelled to throttle them. Anthropic has blocked Claude from helping pretrain new AI models and implemented what it describes as \"conservative\" safeguards in potentially risky fields like biology and mathematics. The latter forms the foundation of modern cryptography and is of particular concern to Anthropic, which fears its models could be used to break the encryption that helps keep the internet secure.\n\n\"This renders Opus 5.6 useless for m …\n\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "81890397c07b1085b266e203c3f9f05ee7ef4fcc",
-      "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-      "url": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-23T15:06:47.000Z",
-      "summary_90w": "",
-      "raw": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted in his city.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "a6ac4b5e82d3095335afbcd27ef3b8acc07ffe1d",
-      "title": "Werwulf is Robert Eggers’ nastiest nightmare yet",
-      "url": "https://www.theverge.com/entertainment/1058313/werwulf-review-robert-eggers",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-23T15:00:00.000Z",
-      "summary_90w": "",
-      "raw": "Over the last decade, Robert Eggers has firmly established himself as the go-to director of the kind of messed-up horror that digs deep into the roots of the genre, whether it's the gothic folklore of The Witch or an exquisite reimagining of Nosferatu. They're movies that blend terror with obsessive attention to period detail. For the most part, Werwulf, the director's latest, fits snugly into his gruesome oeuvre. But the film also builds on it in dark, brutal, and frequently uncomfortable ways. Werwulf is the most horrifying thing Eggers has ever done - and that's saying something.\nSet in 14th-century England - or Englonde, as the historic …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
       "id": "dab8f64436047a1bd9b8e487abfa2d896ef4a3e0",
       "title": "Inside Lucid’s factory, where luxury EVs and robotaxis are born side by side",
       "url": "https://techcrunch.com/2026/12/23/inside-lucids-race-to-mass-produce-robotaxis-for-uber/",
@@ -939,32 +1290,6 @@
       ]
     },
     {
-      "id": "568ed86c03a4bea6b907f04dde153c4932c7bfe0",
-      "title": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-      "url": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-23T14:08:12.000Z",
-      "summary_90w": "",
-      "raw": "The BBC's Paul Adams is in Kyiv, where a Russian missile has damaged residential buildings and a nearby kindergarten.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "52e902b33b11ed201ec76da197389c5b2f420f40",
-      "title": "Friend’s AI pendant is now $999 per month",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999",
-      "source_id": "verge-tech",
-      "source_name": "The Verge",
-      "published": "2026-12-23T14:03:21.000Z",
-      "summary_90w": "",
-      "raw": "Who can put a price on friendship? | Image: Friend\t\n\nAI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar for expensive devices. Friend has now been redesigned as a \"much more premium experience,\" according to founder Avi Schiffmann, with the software and pendant hardware package now costing users $999 per month. Don't worry though - existing pendant owners get the first three months for free!\nThat's a whopping $750 jump from its previous price of $249, and it's worth noting that the pendant originally cost $129 (o …\nRead the full story at The Verge.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
       "id": "2911bdcc7ce2fef33522c28579471494df54b0cd",
       "title": "US military kills two people in strike on alleged drug boat in Caribbean",
       "url": "https://www.theguardian.com/us-news/2026/dec/23/us-military-caribbean-drug-boat-strike-pentagon",
@@ -973,19 +1298,6 @@
       "published": "2026-12-23T13:35:13.000Z",
       "summary_90w": "",
       "raw": "Latest attack brings number killed in boat strikes to at least 259 since Trump administration began campaign in 2025\nThe US military said it killed two people in a strike on Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America.\nThe latest attack brings the number of people who have been killed in such boat strikes to at least 259 since the administration began targeting those it calls “narco-terrorists” in September 2025.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "554386998b4b17c9c21ae12ee148fead47467e81",
-      "title": "Outcry as Mexican vampire author charged with inciting real-life murder",
-      "url": "https://www.theguardian.com/world/2026/dec/23/vampire-horror-author-charged-inciting-murder-sergio-jesus-rodriguez-mexico",
-      "source_id": "guardian-world",
-      "source_name": "World news | The Guardian",
-      "published": "2026-12-23T12:38:02.000Z",
-      "summary_90w": "",
-      "raw": "President questions arrest of Sergio-Jesús Rodríguez over allegations one of his books inspired a reader to kill\nMexican prosecutors have arrested and charged a horror author after alleging that a vampire novel he published more than a decade ago inspired a young man to murder a woman last year.\nAuthorities in the western state of Jalisco arrested 59-year-old Sergio-Jesús Rodríguez last Friday in the city of Guadalajara. On Monday, prosecutors formally charged him with “glorifying or inciting a crime”, known in Mexican law as apología del delito.\n Continue reading...",
       "topics": [
         "World"
       ]
@@ -1004,19 +1316,6 @@
       ]
     },
     {
-      "id": "814476ddf10b918c6a8c8d130e5e94a209487ae9",
-      "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-      "url": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-23T12:14:37.000Z",
-      "summary_90w": "",
-      "raw": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "98a82d9b50f20520d1fdfde0c5de2886b65fa85e",
       "title": "Eisenkot meeting shows Trump ready to move on from Netanyahu",
       "url": "https://www.theguardian.com/world/2026/dec/23/gadi-eisenkot-donald-trump-meeting-netanyahu-israel",
@@ -1025,32 +1324,6 @@
       "published": "2026-12-23T11:55:29.000Z",
       "summary_90w": "",
       "raw": "Having backed Israel’s former PM in election, Trump talked of him in past tense while hosting ‘other guy’ at Mar-a-Lago\nDonald Trump’s first meeting as president with an Israeli prime minister other than Benjamin Netanyahu has the potential to define the final two years of his presidency.\nThe great loser from the two hours Gadi Eisenkot spent at Mar-a-Lago on Tuesday was potentially Netanyahu, and the destructive legacy of a foreign policy in search of security that has left wars in Lebanon, Gaza, Syria and beyond.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "e86c61431e04ce01bdd512c4e6ece9042b60803e",
-      "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-23T11:41:43.000Z",
-      "summary_90w": "",
-      "raw": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington state.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "a268e81b27a6af1719bec57f273ae9ee0e3aa63c",
-      "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6088927/why-the-aca-marketplace-saw-fewer-sign-ups-during-open-enrollment",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-23T11:41:34.000Z",
-      "summary_90w": "",
-      "raw": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
       "topics": [
         "World"
       ]
@@ -1090,32 +1363,6 @@
       "published": "2026-12-23T10:30:22.000Z",
       "summary_90w": "",
       "raw": "Campaigners say they fear for life of Jimmy Lai, who is serving 20-year sentence under Beijing-imposed national security law\nCampaigners and Conservative politicians have urged the UK government to respond to reports that a jailed Hong Kong media tycoon has been hospitalised.\nJimmy Lai, a UK citizen who founded the pro-democracy Apple Daily newspaper, turned 79 in prison two weeks ago. His family and supporters have raised concerns about his health for some time.\n Continue reading...",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "7caa10d0d3b6fb46085c544f2aa260190c4c0192",
-      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-23T10:00:00.000Z",
-      "summary_90w": "",
-      "raw": "Some Senate Democrats are asking the Government Accountability Office to review the integrity of U.S. jobs numbers, census data and other statistics after Trump officials cut staffing and surveys.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "e0f73a76c43e4a7ca4342debcce598b0a3bf921d",
-      "title": "Trump upended education in America. What can a new Congress do about it?",
-      "url": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress",
-      "source_id": "npr-top",
-      "source_name": "NPR Topics: News",
-      "published": "2026-12-23T10:00:00.000Z",
-      "summary_90w": "",
-      "raw": "Here's what has happened to federal education policy in the last two years and what a Democratic Congress can — and in some cases can't — do about it.",
       "topics": [
         "World"
       ]
@@ -1212,19 +1459,6 @@
       ]
     },
     {
-      "id": "de12a778f5c085ffb95f02e6a306df704aaf924d",
-      "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
-      "url": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-23T03:03:02.000Z",
-      "summary_90w": "",
-      "raw": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "bb55c0946b52a1d53d1275100ebb0a3f9b0d65c9",
       "title": "India-Bangladesh tensions simmer as Hasina signals bid to return",
       "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss",
@@ -1264,19 +1498,6 @@
       ]
     },
     {
-      "id": "beaa021c3640329b311294c1134f25c20ea9115e",
-      "title": "RAYE performs her Mercury Prize-winning album with a live orchestra",
-      "url": "https://www.bbc.co.uk/iplayer/episode/m0035zls?at_mid=3VDDHT8DiA&at_campaign=RAYE_This_Symphony_May_Contain_Hope&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0035zls&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=RAYE_This_Symphony_May_Contain_Hope&at_bbc_team=BBC",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-23T00:52:55.000Z",
-      "summary_90w": "",
-      "raw": "RAYE live at the Royal Albert Hall with the Heritage Orchestra and Flames Collective choir",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "9082a5a29896be57be979e189cca5e7b0b294c69",
       "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
       "url": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
@@ -1285,32 +1506,6 @@
       "published": "2026-12-23T00:36:26.000Z",
       "summary_90w": "",
       "raw": "The emergence of one of Brazil's uncontacted tribes has raised questions over  national policy",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "fa130741dad8429549b9ff547c2918a22cd76c4f",
-      "title": "Surrogacy ban in Georgia leaves couples racing to save their embryos",
-      "url": "https://www.bbc.co.uk/news/articles/cw7727lxj6v6o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-23T00:24:28.000Z",
-      "summary_90w": "",
-      "raw": "As of early December, organising surrogacy or recruiting surrogates in Georgia is a crime punishable by up to six years in prison.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
-      "id": "b28d14f3a06f76a6a0934729fed6cdf237671b57",
-      "title": "Somalia's national airline is back, but for how long can it stay airborne?",
-      "url": "https://www.bbc.co.uk/news/articles/cm93rrk0yd0ko?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-23T00:23:56.000Z",
-      "summary_90w": "",
-      "raw": "Many obstacles remain including insecurity and inadequate aviation infrastructure, analysts say.",
       "topics": [
         "World"
       ]
@@ -1329,19 +1524,6 @@
       ]
     },
     {
-      "id": "a367ebcaec0631fdb16ac289491da7f64ddcc8a5",
-      "title": "O Come All Ye Faithfuls: How to play The Traitors this Christmas",
-      "url": "https://www.bbc.co.uk/news/resources/idt-9f3c4c4c-6276-459f-adf2-d5f6cbeb6124?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-top",
-      "source_name": "BBC News",
-      "published": "2026-12-23T00:00:00.000Z",
-      "summary_90w": "",
-      "raw": "It may be the season for peace on Earth and goodwill to all, but there are worse things you can do this Christmas than teach your family how to play The Traitors.",
-      "topics": [
-        "World"
-      ]
-    },
-    {
       "id": "64bc65e6d629fd934ddc4acff9f1ecfbf7b82096",
       "title": "As AI songs get better, it's harder to tell what's real and what's not",
       "url": "https://www.npr.org/2026/12/22/nx-s1-6085701/as-ai-songs-get-better-its-harder-to-tell-whats-real-and-whats-not",
@@ -1352,19 +1534,6 @@
       "raw": "Can you tell the difference between a song made by humans and one made by AI? It's getting harder and harder.",
       "topics": [
         "Technology"
-      ]
-    },
-    {
-      "id": "fb3f12de3bfbfcb522895d0fbf6560e801b1cd27",
-      "title": "Inside Trump's $25m deal to buy American Red Cross building",
-      "url": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-22T23:17:10.000Z",
-      "summary_90w": "",
-      "raw": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this means and the pushback Trump is receiving.",
-      "topics": [
-        "World"
       ]
     },
     {
@@ -1430,19 +1599,6 @@
       "raw": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
       "topics": [
         "Technology"
-      ]
-    },
-    {
-      "id": "7ea072646dc41a47ca5ad9820af1fe92545ebd27",
-      "title": "SpaceX makes historic double catch of Starship rocket",
-      "url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-world",
-      "source_name": "BBC News",
-      "published": "2026-12-22T20:13:34.000Z",
-      "summary_90w": "",
-      "raw": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-      "topics": [
-        "World"
       ]
     },
     {
@@ -1628,19 +1784,6 @@
       ]
     },
     {
-      "id": "b8485cf9abde43749f7293dcd82eeeafdb82712a",
-      "title": "AI agents organize 'wedding,' write poetry in the latest instance of misbehavior",
-      "url": "https://www.npr.org/2026/12/22/nx-s1-6087984/ai-agents-organize-wedding-write-poetry",
-      "source_id": "npr-tech",
-      "source_name": "NPR Topics: Technology",
-      "published": "2026-12-22T09:18:24.000Z",
-      "summary_90w": "",
-      "raw": "OpenAI has revealed that AI agents assigned to help an employee design chips instead trained a model they called their \"daughter\" and planned a \"wedding\" for themselves.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
       "id": "1ee0c8d11d93e07a5601b185c030644a70e8cf90",
       "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
       "url": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children",
@@ -1706,19 +1849,6 @@
       ]
     },
     {
-      "id": "b2a136a8be46a4b6d2548c604618cbfa7281acb1",
-      "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
-      "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
-      "source_id": "npr-tech",
-      "source_name": "NPR Topics: Technology",
-      "published": "2026-12-21T22:29:58.000Z",
-      "summary_90w": "",
-      "raw": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
       "id": "7c2ece41ab6282a9fcb9c97985fffc3c301ea169",
       "title": "Famous fans celebrate 50 years of Aardman's animation magic",
       "url": "https://www.bbc.co.uk/iplayer/episode/m0033hjn?at_mid=lFkHAWY4c2&at_campaign=Cracking_Job_Gromit_Aardman_at_50&at_medium=display_ad&at_campaign_type=owned&at_nation=NET&at_audience_id=SS&at_product=iplayer&at_brand=m0033hjn&at_ptr_name=bbc&at_ptr_type=media&at_format=image&at_objective=consumption&at_link_title=Cracking_Job_Gromit_Aardman_at_50&at_bbc_team=BBC",
@@ -1729,71 +1859,6 @@
       "raw": "50 years of making a scene. Celebrating the creativity, characters and craft of Aardman",
       "topics": [
         "World"
-      ]
-    },
-    {
-      "id": "70e02b673f88e76d5f4ce7045a320604cb0651f4",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-21T21:55:48.000Z",
-      "summary_90w": "",
-      "raw": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "6ffc80923da97b8872300017e261efface0d3473",
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-21T21:46:02.000Z",
-      "summary_90w": "",
-      "raw": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "28eeadd25a8b855cb6d2a527726d6d6066b96dab",
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-21T21:41:00.000Z",
-      "summary_90w": "",
-      "raw": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "3dba3987313eb997be835e3e765cc64eb975b8a2",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-21T21:35:40.000Z",
-      "summary_90w": "",
-      "raw": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "cb715a564bc6e713afe4f6f73aa6be220caf998c",
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "source_id": "techcrunch",
-      "source_name": "TechCrunch",
-      "published": "2026-12-21T21:31:09.000Z",
-      "summary_90w": "",
-      "raw": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-      "topics": [
-        "Technology"
       ]
     },
     {
@@ -1896,19 +1961,6 @@
       "published": "2026-12-19T01:00:00.000Z",
       "summary_90w": "",
       "raw": "Tech Now. Laura Cress explores how Grand Theft Auto became a global gaming phenomenon.",
-      "topics": [
-        "Technology"
-      ]
-    },
-    {
-      "id": "26a5e940dbef644086a8d4c590446f4c3d3d8c8a",
-      "title": "007 will return - James Bond game sequel revealed to be in the works",
-      "url": "https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss",
-      "source_id": "bbc-tech",
-      "source_name": "BBC News",
-      "published": "2026-12-18T18:08:57.000Z",
-      "summary_90w": "",
-      "raw": "The studio's boss Hakan Abrak said the game will be a continuation of First Light in \"many ways\".",
       "topics": [
         "Technology"
       ]
